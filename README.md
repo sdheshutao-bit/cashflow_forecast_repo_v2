@@ -1,2 +1,86 @@
 # cashflow_forecast_repo_v2
-面向低频强约束时序的“事件—入账—可得”防泄露协议与合同版本化基线双层偏差分解研究的代码库
+
+面向低频强约束时序的“事件—入账—可得”防泄露协议与合同版本化基线、双层偏差分解、
+深度概率预测与保形校准的可复现代码库。本仓库配套同名学术论文，全部核心实验均可
+在公开合成数据上一键复现；真实企业脱敏数据因合规要求不随仓库发布。
+
+## 目录结构
+
+```
+cashflow_forecast_repo_v2/
+├── README.md                 # 本说明
+├── LICENSE                  # MIT 许可证
+├── requirements.txt         # 依赖清单
+├── .gitignore               # 排除真实数据与缓存
+├── run_experiments.py       # 一键复现全部实验
+├── config/
+│   └── rolling_origin.py    # 切分、滚动原点、模型参数集中配置
+├── src/
+│   ├── synthetic_data.py    # 合成序列与 60×108 合成面板（替代真实数据）
+│   ├── data_validation.py   # SHA-256 快照校验与会计恒等式勾稽
+│   ├── baselines.py         # 朴素/季节朴素/均值基准、MAE/WAPE/MASE、DM 检验
+│   ├── conformal.py         # 分裂/分块保形区间与滚动原点评估
+│   └── contract_prior.py    # 防泄露协议、合同版本化基线、双层分解、Ridge 消融
+└── tests/
+    └── test_basics.py       # 单元测试
+```
+
+## 环境要求
+
+- Python 3.9 及以上；
+- 依赖：numpy、pandas、scipy、scikit-learn、openpyxl（见 `requirements.txt`）。
+
+安装：
+
+```bash
+pip install -r requirements.txt
+```
+
+## 快速开始
+
+一键运行全部实验（无需真实数据，自动生成合成面板）：
+
+```bash
+python run_experiments.py
+```
+
+运行单元测试（需安装 pytest：`pip install pytest`）：
+
+```bash
+python -m pytest
+```
+
+## 模块与论文内容对应
+
+| 论文内容 | 对应模块 |
+|---|---|
+| 三时点防泄露协议、信息集边界 | `src/contract_prior.py` |
+| 合同版本化基线、双层偏差分解 | `src/contract_prior.py` |
+| G1–G4 滚动原点消融 | `src/contract_prior.py` |
+| 朴素基准、MASE、DM 显著性检验 | `src/baselines.py` |
+| 分裂/分块保形、滚动原点 | `src/conformal.py` |
+| 数据快照哈希、勾稽核验 | `src/data_validation.py` |
+
+## 数据说明
+
+- 公开仓库**不含真实企业数据**，`.gitignore` 已排除所有 `.xlsx/.xls` 及私有目录；
+- `src/synthetic_data.py` 用固定随机种子生成结构一致的 60 项目 × 108 个月
+  （6,480 行）合成面板，保证实验流程可被读者独立复现；
+- 对接真实数据时，可在内部环境按 `data_validation` 的字段口径读取 Excel，
+  并复用 `baselines`、`conformal`、`contract_prior` 的全部函数，切分参数以
+  `config/rolling_origin.py` 为准。
+
+## 代码可用性声明（论文用，替换占位后即可）
+
+> 本文代码与复现流程托管于 GitHub：https://github.com/<用户名>/cashflow_forecast_repo_v2
+> （版本 v1.0，归档 DOI：https://doi.org/10.5281/zenodo/<编号>）。仓库包含全部
+> 源代码、单元测试、依赖清单与合成数据生成脚本；因涉及企业脱敏数据，原始数据集不
+> 公开，读者可通过合成数据复现全部实验流程。
+
+## 许可证
+
+本项目基于 MIT 许可证发布，详见 `LICENSE`。
+
+## 引用
+
+如本仓库对您的研究有帮助，请按论文或归档 DOI 引用，并注明版本号 v1.0。
