@@ -10,7 +10,8 @@
 全部核心实验均可在公开合成数据上一键复现；真实企业脱敏数据因合规要求不随仓库发布。
 
 - GitHub 仓库：https://github.com/sdheshutao-bit/cashflow_forecast_repo_v2
-- Zenodo 归档 DOI：[10.5281/zenodo.25635947](https://doi.org/10.5281/zenodo.25635947)
+- Zenodo 概念 DOI（始终指向最新版本）：[10.5281/zenodo.25635946](https://doi.org/10.5281/zenodo.25635946)
+- 最新版本 v1.1.0 归档 DOI：[10.5281/zenodo.25680761](https://doi.org/10.5281/zenodo.25680761)
 - 许可证：MIT
 
 ## 版本历史
@@ -18,7 +19,7 @@
 | 版本 | 内容 | Zenodo 归档 |
 |---|---|---|
 | v1.0（2026-12-25） | 防泄露协议、合同版本化基线、双层分解、基准与保形模块 | [10.5281/zenodo.25635947](https://doi.org/10.5281/zenodo.25635947) |
-| v1.1.0（2026-12-27） | 新增加总矩阵与 BU/OLS/WLS/MinT 投影调和、共享 MLP 基础预测器、零截断区间及对应测试，补充 CITATION.cff | 发布后由 Zenodo 自动归档 |
+| v1.1.0（2026-12-27） | 新增加总矩阵与 BU/OLS/WLS/MinT 投影调和、共享 MLP 基础预测器、零截断区间及对应测试，补充 CITATION.cff | [10.5281/zenodo.25680761](https://doi.org/10.5281/zenodo.25680761) |
 
 ## 目录结构
 
@@ -98,9 +99,10 @@ python -m pytest
 ## 代码可用性声明（论文用）
 
 > 本文代码与复现流程托管于 GitHub：https://github.com/sdheshutao-bit/cashflow_forecast_repo_v2
-> （版本 v1.0，归档 DOI：https://doi.org/10.5281/zenodo.25635947）。仓库包含全部
-> 源代码、单元测试、依赖清单与合成数据生成脚本；因涉及企业脱敏数据，原始数据集不
-> 公开，读者可通过合成数据复现全部实验流程。
+> （最新版本 v1.1.0，归档 DOI：https://doi.org/10.5281/zenodo.25680761；
+> 概念 DOI：https://doi.org/10.5281/zenodo.25635946）。仓库包含全部源代码、
+> 单元测试、依赖清单与合成数据生成脚本；因涉及企业脱敏数据，原始数据集不公开，
+> 读者可通过合成数据复现全部实验流程。
 
 ## 许可证
 
@@ -108,7 +110,9 @@ python -m pytest
 
 ## 引用
 
-如本仓库对您的研究有帮助，请按 `CITATION.cff` 或归档 DOI 引用，并注明版本号 v1.0：
+如本仓库对您的研究有帮助，请按 `CITATION.cff` 或归档 DOI 引用，并注明版本号：
 
-> 和树涛, 许学斌. cashflow_forecast_repo_v2 (v1.0)[CP/OL]. Zenodo, 2026.
-> DOI: 10.5281/zenodo.25635947. https://doi.org/10.5281/zenodo.25635947
+> 和树涛, 许学斌. cashflow_forecast_repo_v2 (v1.1.0)[CP/OL]. Zenodo, 2026.
+> DOI: 10.5281/zenodo.25680761. https://doi.org/10.5281/zenodo.25680761
+
+历史版本 v1.0：DOI 10.5281/zenodo.25635947。
