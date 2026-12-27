@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "cashflow_forecast_repo_v2: Hierarchical cash flow forecasting, coherent reconciliation and point-in-time anti-leakage protocol"
+version: "1.1.0"
+date-released: "2026-12-27"
+license: MIT
+repository-code: "https://github.com/sdheshutao-bit/cashflow_forecast_repo_v2"
+doi: 10.5281/zenodo.25635947
+url: "https://doi.org/10.5281/zenodo.25635947"
+type: software
+authors:
+  - name: "和树涛"
+  - name: "许学斌"
+preferred-citation:
+  type: software
+  title: "cashflow_forecast_repo_v2 (v1.1.0)"
+  version: "1.1.0"
+  doi: 10.5281/zenodo.25635947
+  authors:
+    - name: "和树涛"
+    - name: "许学斌"
+  year: 2026

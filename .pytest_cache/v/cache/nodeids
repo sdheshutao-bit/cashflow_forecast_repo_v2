@@ -1,0 +1,21 @@
+[
+  "tests/test_basics.py::test_block_conformal_returns_blocks",
+  "tests/test_basics.py::test_conformal_bounds_and_width",
+  "tests/test_basics.py::test_hash_deterministic",
+  "tests/test_basics.py::test_information_set",
+  "tests/test_basics.py::test_mae_known_value",
+  "tests/test_basics.py::test_mase_sign",
+  "tests/test_basics.py::test_no_leakage_assertion",
+  "tests/test_basics.py::test_reconciliation_zero",
+  "tests/test_basics.py::test_ridge_ablation_shape",
+  "tests/test_basics.py::test_two_layer_identity_closes",
+  "tests/test_basics.py::test_validation_report_pass",
+  "tests/test_basics.py::test_wape_range",
+  "tests/test_hierarchy.py::test_aggregation_matrix_shape",
+  "tests/test_hierarchy.py::test_coherence_error_positive_for_independent_forecast",
+  "tests/test_hierarchy.py::test_reconciled_forecast_is_coherent",
+  "tests/test_hierarchy.py::test_zero_truncated_interval_bounds",
+  "tests/test_mlp.py::test_ensemble_train_predict",
+  "tests/test_mlp.py::test_feature_and_target_shapes",
+  "tests/test_mlp.py::test_split_lengths"
+]

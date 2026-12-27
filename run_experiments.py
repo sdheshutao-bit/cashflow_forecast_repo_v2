@@ -9,6 +9,12 @@
 
 import os
 import sys
+import warnings
+
+import numpy as np
+from sklearn.exceptions import ConvergenceWarning
+
+warnings.filterwarnings("ignore", category=ConvergenceWarning)
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(ROOT, "src"))
@@ -23,6 +29,8 @@ import data_validation as dv
 import baselines as bl
 import conformal as cf
 import contract_prior as cp
+import mlp_model as mm
+import hierarchy as hc
 
 
 def section(title):
@@ -93,6 +101,53 @@ def main():
     for h in (1, 3):
         print(f"\n--- 预测步长 h={h} ---")
         print(cp.ridge_ablation(r, c0, cv, ORIGINS, RIDGE_ALPHA, horizon=h).to_string(index=False))
+
+    # ================= 论文一：MLP 基础预测—投影调和—保形校准 =================
+    section("八、共享 MLP 基础预测（180 维特征，5 种子 42–46 集成）")
+    X, Y, months = mm.build_features(panel)
+    Xtr, Ytr, Xcal, Ycal, Xte, Yte = mm.split_by_month(X, Y, months)
+    print("特征维度:", X.shape[1], "| 训练/校准/测试:", Xtr.shape[0], Xcal.shape[0], Xte.shape[0])
+    models = mm.train_ensemble(Xtr, Ytr)
+    base_cal = mm.predict_ensemble(models, Xcal)
+    base_test = mm.predict_ensemble(models, Xte)
+    S = hc.build_aggregation_matrix()
+    print("Base 最大跨层级失配: %.2f" % hc.coherence_error(base_test.mean(axis=0), S))
+
+    section("九、BU/OLS/WLS/MinT-Shrink 调和与企业层精度")
+    print("%-16s %12s %14s %14s" % ("方法", "相干误差", "企业层WAPE%", "分层加权WAPE%"))
+    tilde_cal, tilde_test = {}, {}
+    for method in ("BU", "OLS", "WLS", "MinT"):
+        t_cal = hc.reconcile(base_cal, S, Ycal - base_cal, method)
+        t_test = hc.reconcile(base_test, S, Ycal - base_cal, method)
+        tilde_cal[method], tilde_test[method] = t_cal, t_test
+        print("%-16s %12.2f %14.2f %14.2f" % (
+            method, hc.coherence_error(t_test.mean(axis=0), S),
+            hc.enterprise_wape_series(Yte, t_test),
+            hc.level_weighted_wape(Yte.mean(axis=0), t_test.mean(axis=0), 1, 3)))
+
+    section("十、DM 检验（WLS 调和 vs Base，企业层绝对误差）")
+    e_base = np.abs(Yte[:, 0] - base_test[:, 0])
+    e_wls = np.abs(Yte[:, 0] - tilde_test["WLS"][:, 0])
+    for h, name in ((1, "单步 h=1"), (3, "多步 h=3")):
+        dm_stat, p_val, verdict = bl.diebold_mariano(
+            e_base, e_wls, horizon=h, loss="absolute")
+        print("%s: DM = %.3f | p = %.4f | %s" % (name, dm_stat, p_val, verdict))
+
+    section("十一、调和后保形区间与零截断（目标覆盖率 90%）")
+    interval = hc.zero_truncated_interval(Ycal, tilde_cal["WLS"],
+                                          tilde_test["WLS"], ALPHA)
+    for k in ("分位数q", "对称下界均值", "对称平均宽度", "零截断平均宽度"):
+        print(f"{k}: {interval[k]:.2f}")
+    cov_zero = float(np.mean(
+        (Yte[:, 0] >= interval["零截断下界"]) &
+        (Yte[:, 0] <= interval["零截断上界"])) * 100.0)
+    print("零截断经验覆盖率: %.1f%%" % cov_zero)
+
+    section("十二、MinT 收缩系数 λ 敏感性（企业层 WAPE）")
+    for lam in (0.0, 0.25, 0.5, 0.75, 1.0):
+        t_test = hc.reconcile(base_test, S, Ycal - base_cal, "MinT", lam=lam)
+        print("lambda = %.2f | 企业层 WAPE = %.2f%%" % (
+            lam, hc.enterprise_wape_series(Yte, t_test)))
 
     print("\n全部实验运行结束。")
 
