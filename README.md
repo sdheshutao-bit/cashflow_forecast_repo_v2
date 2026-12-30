@@ -11,7 +11,8 @@
 
 - GitHub 仓库：https://github.com/sdheshutao-bit/cashflow_forecast_repo_v2
 - Zenodo 概念 DOI（始终指向最新版本）：[10.5281/zenodo.25635946](https://doi.org/10.5281/zenodo.25635946)
-- 最新版本 v1.1.0 归档 DOI：[10.5281/zenodo.25680761](https://doi.org/10.5281/zenodo.25680761)
+- 论文著录版本 v1.1.0 归档 DOI：[10.5281/zenodo.25680761](https://doi.org/10.5281/zenodo.25680761)
+- 开发版本 v1.2.0：审稿期补充实验与基准口径审计（见 `CHANGELOG.md`，Zenodo 版本 DOI 于 Release 归档后回填）
 - 许可证：MIT
 
 ## 版本历史
@@ -20,6 +21,7 @@
 |---|---|---|
 | v1.0（2026-12-25） | 防泄露协议、合同版本化基线、双层分解、基准与保形模块 | [10.5281/zenodo.25635947](https://doi.org/10.5281/zenodo.25635947) |
 | v1.1.0（2026-12-27） | 新增加总矩阵与 BU/OLS/WLS/MinT 投影调和、共享 MLP 基础预测器、零截断区间及对应测试，补充 CITATION.cff | [10.5281/zenodo.25680761](https://doi.org/10.5281/zenodo.25680761) |
+| v1.2.0（2026-12-31） | 新增 r10–r15 审稿期实验、机制重算与 P2 单点基准审计脚本及聚合结果（`experiments/`、`results/`） | Release 归档后回填 |
 
 ## 目录结构
 
@@ -41,16 +43,20 @@ cashflow_forecast_repo_v2/
 │   ├── contract_prior.py    # 防泄露协议、合同版本化基线、双层分解、Ridge 消融
 │   ├── hierarchy.py         # 加总矩阵 S_R、BU/OLS/WLS/MinT 投影调和、零截断区间
 │   └── mlp_model.py         # 180 维滞后特征、共享 64–32 MLP 与多种子集成
-└── tests/
-    ├── test_basics.py       # 基础单元测试
-    ├── test_hierarchy.py    # 层级矩阵与调和测试
-    └── test_mlp.py          # 特征构造与 MLP 集成测试
+├── tests/
+│   ├── test_basics.py       # 基础单元测试
+│   ├── test_hierarchy.py    # 层级矩阵与调和测试
+│   └── test_mlp.py          # 特征构造与 MLP 集成测试
+├── experiments/             # r10–r15 审稿期补充实验与口径审计（见该目录 README）
+├── results/                 # 各轮聚合指标 JSON（无项目级明细）
+└── CHANGELOG.md             # 版本变更记录
 ```
 
 ## 环境要求
 
 - Python 3.9 及以上；
-- 依赖：numpy、pandas、scipy、scikit-learn、openpyxl（见 `requirements.txt`）。
+- 依赖：numpy、pandas、scipy、scikit-learn、openpyxl；补充实验另用
+  statsmodels、xgboost、lightgbm（LSTM/GRU 对照可选 PyTorch），见 `requirements.txt`。
 
 安装：
 
@@ -86,6 +92,15 @@ python -m pytest
 | 朴素基准、MASE、DM 显著性检验 | `src/baselines.py` |
 | 分裂/分块保形、滚动原点 | `src/conformal.py` |
 | 数据快照哈希、勾稽核验 | `src/data_validation.py` |
+
+## 审稿期补充实验（r10–r15，v1.2.0）
+
+`experiments/` 按轮次收录重建实证、多预测器对照、机制重算与基准口径审计脚本，
+聚合结果见 `results/`，详见 [`experiments/README.md`](experiments/README.md)。
+其中 r15 将论文二朴素/季节基准统一为 8 个滚动原点、第 h 目标月单点与标准 12 月同比，
+纠正了早期路径拼接与月份索引错位；该脚本可在指定脱敏 Excel 后独立复现
+`results/r15/p2_naive_direct.json`。Word 排版、字数压缩、期刊适配与投稿回应脚本
+不属于研究复现代码，未纳入公开仓库。
 
 ## 数据说明
 

@@ -1,0 +1,382 @@
+{
+ "meta": {
+  "tr": [
+   6,
+   78
+  ],
+  "cal": [
+   78,
+   90
+  ],
+  "te": [
+   90,
+   108
+  ],
+  "note": "r11 lambda/granularity/direction/mlp-ablation; seed42-46"
+ },
+ "lambda_scan": {
+  "Ridge": {
+   "BU": {
+    "ent": 70.111,
+    "grp": 70.212,
+    "proj": 73.684,
+    "coh": 0.0
+   },
+   "WLS": {
+    "ent": 70.447,
+    "grp": 70.547,
+    "proj": 74.018,
+    "coh": 0.0
+   },
+   "lam_0.1": {
+    "ent": 70.447,
+    "grp": 70.547,
+    "proj": 74.018,
+    "coh": 0.0
+   },
+   "lam_0.3": {
+    "ent": 70.447,
+    "grp": 70.547,
+    "proj": 74.018,
+    "coh": 0.0
+   },
+   "lam_0.5": {
+    "ent": 70.447,
+    "grp": 70.547,
+    "proj": 74.018,
+    "coh": 0.0
+   },
+   "lam_0.7": {
+    "ent": 70.447,
+    "grp": 70.547,
+    "proj": 74.018,
+    "coh": 0.0
+   },
+   "lam_1.0": {
+    "ent": 70.447,
+    "grp": 70.547,
+    "proj": 74.018,
+    "coh": 0.0
+   }
+  },
+  "HistGB": {
+   "BU": {
+    "ent": 53.15,
+    "grp": 53.15,
+    "proj": 58.515,
+    "coh": 0.0
+   },
+   "WLS": {
+    "ent": 53.195,
+    "grp": 53.195,
+    "proj": 58.553,
+    "coh": 0.0
+   },
+   "lam_0.1": {
+    "ent": 53.281,
+    "grp": 53.281,
+    "proj": 58.629,
+    "coh": 0.0
+   },
+   "lam_0.3": {
+    "ent": 53.217,
+    "grp": 53.217,
+    "proj": 58.573,
+    "coh": 0.0
+   },
+   "lam_0.5": {
+    "ent": 53.204,
+    "grp": 53.204,
+    "proj": 58.562,
+    "coh": 0.0
+   },
+   "lam_0.7": {
+    "ent": 53.199,
+    "grp": 53.199,
+    "proj": 58.557,
+    "coh": 0.0
+   },
+   "lam_1.0": {
+    "ent": 53.195,
+    "grp": 53.195,
+    "proj": 58.553,
+    "coh": 0.0
+   }
+  },
+  "MLP": {
+   "BU": {
+    "ent": 70.63,
+    "grp": 70.821,
+    "proj": 74.918,
+    "coh": 0.0
+   },
+   "WLS": {
+    "ent": 71.926,
+    "grp": 72.119,
+    "proj": 76.173,
+    "coh": 0.0
+   },
+   "lam_0.1": {
+    "ent": 71.824,
+    "grp": 72.019,
+    "proj": 76.057,
+    "coh": 0.0
+   },
+   "lam_0.3": {
+    "ent": 71.884,
+    "grp": 72.078,
+    "proj": 76.119,
+    "coh": 0.0
+   },
+   "lam_0.5": {
+    "ent": 71.906,
+    "grp": 72.099,
+    "proj": 76.146,
+    "coh": 0.0
+   },
+   "lam_0.7": {
+    "ent": 71.917,
+    "grp": 72.11,
+    "proj": 76.161,
+    "coh": 0.0
+   },
+   "lam_1.0": {
+    "ent": 71.926,
+    "grp": 72.119,
+    "proj": 76.173,
+    "coh": 0.0
+   }
+  }
+ },
+ "granularity": {
+  "Ridge": {
+   "two_layer": {
+    "ent": 70.206,
+    "top_leaf_gap": 0.0,
+    "n_nodes": 61
+   },
+   "two_group": {
+    "ent": 70.356,
+    "top_leaf_gap": 0.0,
+    "n_nodes": 63
+   },
+   "three_layer": {
+    "ent": 70.447,
+    "top_leaf_gap": 0.0,
+    "n_nodes": 64
+   }
+  },
+  "HistGB": {
+   "two_layer": {
+    "ent": 53.168,
+    "top_leaf_gap": 0.0,
+    "n_nodes": 61
+   },
+   "two_group": {
+    "ent": 53.215,
+    "top_leaf_gap": 0.0,
+    "n_nodes": 63
+   },
+   "three_layer": {
+    "ent": 53.217,
+    "top_leaf_gap": 0.0,
+    "n_nodes": 64
+   }
+  },
+  "MLP": {
+   "two_layer": {
+    "ent": 71.686,
+    "top_leaf_gap": 0.0,
+    "n_nodes": 61
+   },
+   "two_group": {
+    "ent": 71.885,
+    "top_leaf_gap": 0.0,
+    "n_nodes": 63
+   },
+   "three_layer": {
+    "ent": 71.884,
+    "top_leaf_gap": 0.0,
+    "n_nodes": 64
+   }
+  }
+ },
+ "direction": {
+  "Ridge": {
+   "Base": {
+    "dir_acc": 77.778,
+    "MAE": 38831.109,
+    "MaxAE": 72982.562,
+    "MaxAE_month": 90
+   },
+   "BU": {
+    "dir_acc": 77.778,
+    "MAE": 37471.339,
+    "MaxAE": 71238.461,
+    "MaxAE_month": 90
+   },
+   "WLS": {
+    "dir_acc": 77.778,
+    "MAE": 37650.76,
+    "MaxAE": 71468.721,
+    "MaxAE_month": 90
+   },
+   "MinT": {
+    "dir_acc": 77.778,
+    "MAE": 37650.761,
+    "MaxAE": 71468.72,
+    "MaxAE_month": 90
+   }
+  },
+  "HistGB": {
+   "Base": {
+    "dir_acc": 61.111,
+    "MAE": 28578.228,
+    "MaxAE": 63474.52,
+    "MaxAE_month": 90
+   },
+   "BU": {
+    "dir_acc": 61.111,
+    "MAE": 28406.391,
+    "MaxAE": 61690.475,
+    "MaxAE_month": 107
+   },
+   "WLS": {
+    "dir_acc": 61.111,
+    "MAE": 28430.32,
+    "MaxAE": 61869.925,
+    "MaxAE_month": 90
+   },
+   "MinT": {
+    "dir_acc": 61.111,
+    "MAE": 28442.308,
+    "MaxAE": 61973.369,
+    "MaxAE_month": 90
+   }
+  },
+  "MLP": {
+   "Base": {
+    "dir_acc": 66.667,
+    "MAE": 38851.546,
+    "MaxAE": 68969.562,
+    "MaxAE_month": 106
+   },
+   "BU": {
+    "dir_acc": 66.667,
+    "MAE": 37748.625,
+    "MaxAE": 68799.769,
+    "MaxAE_month": 106
+   },
+   "WLS": {
+    "dir_acc": 66.667,
+    "MAE": 38441.16,
+    "MaxAE": 68911.172,
+    "MaxAE_month": 106
+   },
+   "MinT": {
+    "dir_acc": 66.667,
+    "MAE": 38419.068,
+    "MaxAE": 68904.703,
+    "MaxAE_month": 106
+   }
+  }
+ },
+ "mlp_ablation": {
+  "z": {
+   "Base": {
+    "ent": 72.694,
+    "grp": 72.721,
+    "proj": 74.918,
+    "coh": 324.708
+   },
+   "MinT": {
+    "ent": 71.884,
+    "grp": 72.078,
+    "proj": 76.119,
+    "coh": 0.0
+   },
+   "pred_mean": 14781.277,
+   "actual_mean": 53445.637,
+   "ratio": 0.277,
+   "bias": 24981.554,
+   "Base_biasCorr": {
+    "ent": 47.344,
+    "grp": 48.217,
+    "proj": 59.514,
+    "coh": 330.491
+   },
+   "MinT_biasCorr": {
+    "ent": 46.779,
+    "grp": 47.706,
+    "proj": 60.187,
+    "coh": 0.0
+   },
+   "pred_mean_bc": 39762.831,
+   "ratio_bc": 0.744
+  },
+  "log": {
+   "Base": {
+    "ent": 2205.571,
+    "grp": 482.502,
+    "proj": 187.602,
+    "coh": 5737781.871
+   },
+   "MinT": {
+    "ent": 925.244,
+    "grp": 925.244,
+    "proj": 945.052,
+    "coh": 0.0
+   },
+   "pred_mean": 1190285.13,
+   "actual_mean": 53445.637,
+   "ratio": 22.271,
+   "bias": -32611297209866.984,
+   "Base_biasCorr": {
+    "ent": 100.0,
+    "grp": 100.0,
+    "proj": 100.0,
+    "coh": 0.0
+   },
+   "MinT_biasCorr": {
+    "ent": 100.0,
+    "grp": 100.0,
+    "proj": 100.0,
+    "coh": 0.0
+   },
+   "pred_mean_bc": 0.0,
+   "ratio_bc": 0.0
+  },
+  "mean": {
+   "Base": {
+    "ent": 64.438,
+    "grp": 64.71,
+    "proj": 73.535,
+    "coh": 1306.351
+   },
+   "MinT": {
+    "ent": 64.159,
+    "grp": 64.424,
+    "proj": 73.926,
+    "coh": 0.0
+   },
+   "pred_mean": 19698.035,
+   "actual_mean": 53445.637,
+   "ratio": 0.369,
+   "bias": 23728.673,
+   "Base_biasCorr": {
+    "ent": 40.082,
+    "grp": 41.852,
+    "proj": 60.903,
+    "coh": 1783.359
+   },
+   "MinT_biasCorr": {
+    "ent": 39.903,
+    "grp": 41.883,
+    "proj": 61.018,
+    "coh": 0.0
+   },
+   "pred_mean_bc": 43426.708,
+   "ratio_bc": 0.813
+  }
+ }
+}

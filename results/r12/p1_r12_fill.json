@@ -1,0 +1,30 @@
+{
+ "actual_mean": 53445.64,
+ "conformal_mint_n12_90": {
+  "sym_cov": 77.78,
+  "sym_width": 135629.59,
+  "sym_width0": 83034.54,
+  "asym_cov": 77.78,
+  "asym_width": 73603.64,
+  "asym_width0": 73603.64,
+  "online_cov": 77.78,
+  "online_width": 136341.24,
+  "online_width0": 83390.37
+ },
+ "extra_models_base": {
+  "Linear": {
+   "ent_wape": 94.513,
+   "grp_wape": 94.558,
+   "proj_wape": 98.987,
+   "pred_mean": 13015.85,
+   "ratio": 0.244
+  },
+  "XGBoost": {
+   "ent_wape": 59.176,
+   "grp_wape": 58.987,
+   "proj_wape": 64.743,
+   "pred_mean": 28458.9,
+   "ratio": 0.532
+  }
+ }
+}
