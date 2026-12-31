@@ -15,7 +15,7 @@
 - GitHub 仓库：https://github.com/sdheshutao-bit/cashflow_forecast_repo_v2
 - Zenodo 概念 DOI（始终指向最新版本）：[10.5281/zenodo.25635946](https://doi.org/10.5281/zenodo.25635946)
 - 已核实固定归档：v1.0 [10.5281/zenodo.25635947](https://doi.org/10.5281/zenodo.25635947)、v1.1.0 [10.5281/zenodo.25680761](https://doi.org/10.5281/zenodo.25680761)
-- 当前开发版本：**v1.3.0**（统计加固、跨主体复现、严格 PIT 与稳健性网格；固定版本 DOI 于 Zenodo 归档后回填）
+- 当前开发版本：**v1.3.0**（统计加固、跨主体复现、严格 PIT 与稳健性网格；Zenodo 固定版本 DOI：[10.5281/zenodo.25829817](https://doi.org/10.5281/zenodo.25829817)）
 - 许可证：MIT
 
 ## 版本历史
@@ -25,7 +25,7 @@
 | v1.0（2026-12-25） | 防泄露协议、合同版本化基线、双层分解、基准与保形模块 | [10.5281/zenodo.25635947](https://doi.org/10.5281/zenodo.25635947) |
 | v1.1.0（2026-12-27） | 新增加总矩阵与 BU/OLS/WLS/MinT 投影调和、共享 MLP 基础预测器、零截断区间及测试，补充 CITATION.cff | [10.5281/zenodo.25680761](https://doi.org/10.5281/zenodo.25680761) |
 | v1.2.0（2026-12-31） | 新增 r10–r15 重建实证、多模型对照、机制重算与 P2 单点基准审计脚本及聚合结果（`experiments/`、`results/`） | 见概念 DOI |
-| v1.3.0（2026-12-31） | 新增 `experiments/statistical_hardening/`：多重校正/TOST/块自助/MCS、λ 与保形敏感性、泄露剂量、四家主体跨企业复现、严格发布日 PIT 与固定视野锚点、异常月/α/LOCF 稳健网格、发布计数核查；路径占位化与发布脱敏 | 归档后回填 |
+| v1.3.0（2026-12-31） | 新增 `experiments/statistical_hardening/`：多重校正/TOST/块自助/MCS、λ 与保形敏感性、泄露剂量、四家主体跨企业复现、严格发布日 PIT 与固定视野锚点、异常月/α/LOCF 稳健网格、发布计数核查；路径占位化与发布脱敏 | [10.5281/zenodo.25829817](https://doi.org/10.5281/zenodo.25829817) |
 
 ## 目录结构
 
@@ -107,8 +107,7 @@ python -m pytest -q           # 单元测试
 
 > 复现代码、合成数据脚本、单元测试与聚合结果托管于
 > GitHub（https://github.com/sdheshutao-bit/cashflow_forecast_repo_v2），
-> 并在 Zenodo 归档（概念 DOI：10.5281/zenodo.25635946；
-> v1.3.0 固定版本 DOI 以正式 Release 归档记录为准），采用 MIT 许可证。
+> 并在 Zenodo 归档（v1.3.0 固定版本 DOI：10.5281/zenodo.25829817；概念 DOI：10.5281/zenodo.25635946），采用 MIT 许可证。
 > 原始企业面板与时间戳受保密协议限制不公开；论文数值对应聚合结果与
 > `experiments/statistical_hardening/` 脚本，表号—脚本—JSON 对应见 `docs/supplement_map.csv`。
 
@@ -117,6 +116,7 @@ python -m pytest -q           # 单元测试
 MIT License，详见 `LICENSE`。引用请使用 `CITATION.cff` 与对应固定版本 DOI：
 
 > 和树涛, 许学斌. cashflow_forecast_repo_v2 (v1.3.0)[CP/OL]. Zenodo, 2026.
+> DOI: 10.5281/zenodo.25829817. https://doi.org/10.5281/zenodo.25829817
 > 概念 DOI: 10.5281/zenodo.25635946.
 
 历史版本：v1.0 DOI [10.5281/zenodo.25635947](https://doi.org/10.5281/zenodo.25635947)；

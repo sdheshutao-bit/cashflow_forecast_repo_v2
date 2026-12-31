@@ -2,6 +2,8 @@
 
 ## v1.3.0（2026-12-31）
 
+- Zenodo 固定版本 DOI：10.5281/zenodo.25829817（概念 DOI 10.5281/zenodo.25635946）。
+
 统计加固、跨主体复现与发布脱敏版本：
 
 - 新增 `experiments/statistical_hardening/`（r19–r28）：
