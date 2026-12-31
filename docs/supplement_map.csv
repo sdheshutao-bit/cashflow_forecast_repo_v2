@@ -1,0 +1,12 @@
+论文,在线补充材料位置(r30),批次,主要脚本,聚合结果,关键口径
+论文一《分层现金流一致性调和与保形区间校准研究》,"表2、表5—表17及移出的口径映射/保形/跨主体段落",r19,"r19_infer.py; r19_lambda_conformal.py","inference_results.json; lambda_levels.json; conformal_rolling.json","月频原点40/38、季频14/13；SEED=2026；λ=0.3事前设定；DM为HAC+Harvey描述性检验"
+论文一,跨主体分层/调和/保形对照,r21,"r21_cross_firm_p1.py; r21_cross_firm_group.py; r21_cross_firm_stats.py","cross_firm_p1.json; cross_firm_group.json; cross_firm_stats.json","四家结构同构脱敏主体；企业层N=4，项目—月嵌套"
+论文一,校准池发布过滤与PIT,r23,r23_p1_conformal_pit.py,p1_conformal_pit.json,"按发布时间戳过滤校准样本；覆盖率—宽度—截断代价"
+论文二《施工企业现金流防泄露与双层分解研究》,"表3、表5—表24及移出的泄露举例/PIT/稳健性段落",r19,"r19_infer.py; r19_dose_mask.py","inference_results.json; dose_mask_results.json","8个稀疏原点ORIG8；G4为受控前视反事实而非可达精度"
+论文二,跨主体G1/G3/G4与时滞,r21,"r21_cross_firm_p2.py; r21_cross_firm_group.py; r21_cross_firm_stats.py","cross_firm_p2.json; cross_firm_group.json; cross_firm_stats.json; timestamp_audit.json","R_t=现金到账月；正常账期不得记为泄露"
+论文二,严格PIT/固定视野/信息老化,r22,"r22_pit_walkforward.py; r22_pit_fixedh.py; r22_aging_check.py","pit_walkforward_all.json; pit_fixedh_ENT-001.json; aging_check.json","LOCF可得性编码；固定目标月网格与主表原点不同，勿直接比较"
+论文二,提前量锚点/发布延迟,r23,"r23_leadtime_anchor.py; r23_pub_delay_dose.py","leadtime_anchor.json","共同目标T=ORIG8+3；分离信息提前与预测视野"
+论文二,稳健性与编码敏感性,r25,"r25_robust_grid.py; r25b_alpha_locf_all.py","r25_robust.json; r25_alpha_locf.json","异常峰值月留一、中位APE、Ridge α网格、LOCF上限"
+论文二,发布比例与剔除分母,r28,c8_pub_counts.py,c8_pub_counts.json,"四家×评估原点；发布可得比例与标签剔除行数可重跑"
+两篇共用,r10—r15主消融/机制/基准(见v1.2.0),r10—r15,"experiments/r10_rebuild … r15_baseline_audit","results/r10—r15/*.json","正文主表1—4与机制分析的重建结果；ORIG8、Ridge α=1、非负截断"
+说明,"表号—脚本为批次级对应；逐表数值请以终稿表题、JSON键与脚本输出为准","—","—","—","原始面板、时间戳与合同台账不随仓库分发；ENT/PRJ为匿名主键，论文称A—D"

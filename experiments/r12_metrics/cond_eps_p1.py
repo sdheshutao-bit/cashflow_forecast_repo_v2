@@ -7,7 +7,7 @@
 import sys, json
 import numpy as np
 
-SRC = '/home/user/Doubao/chats/841204268537858/rebuild_1226'
+SRC = '${HOME}/Doubao/chats/841204268537858/rebuild_1226'
 sys.path.insert(0, SRC)
 import rebuild_b_full as B  # noqa: E402
 

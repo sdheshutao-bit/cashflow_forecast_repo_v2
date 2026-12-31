@@ -1,18 +1,21 @@
 # cashflow_forecast_repo_v2
 
-施工企业三级分层现金流预测的可复现代码库，同时配套两篇学术论文：
+施工企业分层现金流预测的可复现代码库，配套两篇学术论文（同一研究计划的两个互补问题）：
 
-1. **《分层现金流预测的一致性调和方法研究》**：共享双隐层 MLP 基础预测、
-   加总矩阵投影一致性调和（BU/OLS/WLS/MinT-Shrink）、保形区间校准与零截断；
-2. **《施工企业现金流防泄露协议研究》**：“事件—入账—可得”三时点防泄露协议、
-   合同版本化基线、双层偏差分解与 Ridge 滚动原点消融。
+1. **《分层现金流一致性调和与保形区间校准研究》**：共享双隐层 MLP 基础预测、
+   加总矩阵投影一致性调和（BU/OLS/WLS/MinT-Shrink）、滚动原点评估、
+   DM/HAC/Harvey 检验、保形区间校准、零截断与跨主体复现；
+2. **《施工企业现金流防泄露与双层分解研究》**：“事件—入账—可得”点时（PIT）
+   防泄露协议、合同版本化基线、范围/执行双层偏差分解、Ridge 滚动原点消融、
+   受控前视注入对照与发布时滞审计。
 
-全部核心实验均可在公开合成数据上一键复现；真实企业脱敏数据因合规要求不随仓库发布。
+核心算法可在公开合成数据上运行；真实企业面板受保密协议限制不随仓库发布，
+面向授权数据的审计脚本以路径占位符提供。
 
 - GitHub 仓库：https://github.com/sdheshutao-bit/cashflow_forecast_repo_v2
 - Zenodo 概念 DOI（始终指向最新版本）：[10.5281/zenodo.25635946](https://doi.org/10.5281/zenodo.25635946)
-- 论文著录版本 v1.1.0 归档 DOI：[10.5281/zenodo.25680761](https://doi.org/10.5281/zenodo.25680761)
-- 开发版本 v1.2.0：审稿期补充实验与基准口径审计（见 `CHANGELOG.md`，Zenodo 版本 DOI 于 Release 归档后回填）
+- 已核实固定归档：v1.0 [10.5281/zenodo.25635947](https://doi.org/10.5281/zenodo.25635947)、v1.1.0 [10.5281/zenodo.25680761](https://doi.org/10.5281/zenodo.25680761)
+- 当前开发版本：**v1.3.0**（统计加固、跨主体复现、严格 PIT 与稳健性网格；固定版本 DOI 于 Zenodo 归档后回填）
 - 许可证：MIT
 
 ## 版本历史
@@ -20,114 +23,101 @@
 | 版本 | 内容 | Zenodo 归档 |
 |---|---|---|
 | v1.0（2026-12-25） | 防泄露协议、合同版本化基线、双层分解、基准与保形模块 | [10.5281/zenodo.25635947](https://doi.org/10.5281/zenodo.25635947) |
-| v1.1.0（2026-12-27） | 新增加总矩阵与 BU/OLS/WLS/MinT 投影调和、共享 MLP 基础预测器、零截断区间及对应测试，补充 CITATION.cff | [10.5281/zenodo.25680761](https://doi.org/10.5281/zenodo.25680761) |
-| v1.2.0（2026-12-31） | 新增 r10–r15 审稿期实验、机制重算与 P2 单点基准审计脚本及聚合结果（`experiments/`、`results/`） | Release 归档后回填 |
+| v1.1.0（2026-12-27） | 新增加总矩阵与 BU/OLS/WLS/MinT 投影调和、共享 MLP 基础预测器、零截断区间及测试，补充 CITATION.cff | [10.5281/zenodo.25680761](https://doi.org/10.5281/zenodo.25680761) |
+| v1.2.0（2026-12-31） | 新增 r10–r15 重建实证、多模型对照、机制重算与 P2 单点基准审计脚本及聚合结果（`experiments/`、`results/`） | 见概念 DOI |
+| v1.3.0（2026-12-31） | 新增 `experiments/statistical_hardening/`：多重校正/TOST/块自助/MCS、λ 与保形敏感性、泄露剂量、四家主体跨企业复现、严格发布日 PIT 与固定视野锚点、异常月/α/LOCF 稳健网格、发布计数核查；路径占位化与发布脱敏 | 归档后回填 |
 
 ## 目录结构
 
 ```
 cashflow_forecast_repo_v2/
 ├── README.md                 # 本说明
-├── LICENSE                  # MIT 许可证
-├── CITATION.cff             # 标准引用元数据（含 DOI）
-├── requirements.txt         # 依赖清单
-├── .gitignore               # 排除真实数据与缓存
-├── run_experiments.py       # 一键复现全部实验
+├── LICENSE                   # MIT 许可证
+├── CITATION.cff              # 标准引用元数据（含 DOI）
+├── requirements.txt          # 依赖清单
+├── .gitignore                # 排除真实数据、压缩包与缓存
+├── run_experiments.py        # 合成数据端到端示例
 ├── config/
-│   └── rolling_origin.py    # 切分、滚动原点、模型参数集中配置
+│   └── rolling_origin.py     # 切分、滚动原点、模型参数集中配置
 ├── src/
-│   ├── synthetic_data.py    # 合成序列与 60×108 合成面板（替代真实数据）
-│   ├── data_validation.py   # SHA-256 快照校验与会计恒等式勾稽
-│   ├── baselines.py         # 朴素/季节朴素/均值基准、MAE/WAPE/MASE、DM 检验
-│   ├── conformal.py         # 分裂/分块保形区间与滚动原点评估
-│   ├── contract_prior.py    # 防泄露协议、合同版本化基线、双层分解、Ridge 消融
-│   ├── hierarchy.py         # 加总矩阵 S_R、BU/OLS/WLS/MinT 投影调和、零截断区间
-│   └── mlp_model.py         # 180 维滞后特征、共享 64–32 MLP 与多种子集成
-├── tests/
-│   ├── test_basics.py       # 基础单元测试
-│   ├── test_hierarchy.py    # 层级矩阵与调和测试
-│   └── test_mlp.py          # 特征构造与 MLP 集成测试
-├── experiments/             # r10–r15 审稿期补充实验与口径审计（见该目录 README）
-├── results/                 # 各轮聚合指标 JSON（无项目级明细）
-└── CHANGELOG.md             # 版本变更记录
+│   ├── synthetic_data.py     # 合成序列与 60×108 合成面板（替代真实数据）
+│   ├── data_validation.py    # SHA-256 快照校验与会计恒等式勾稽
+│   ├── baselines.py          # 朴素/季节朴素/均值基准、MAE/WAPE/MASE、DM 检验
+│   ├── conformal.py          # 分裂/分块保形区间与滚动原点评估
+│   ├── contract_prior.py     # 防泄露协议、合同版本化基线、双层分解、Ridge 消融
+│   ├── hierarchy.py          # 加总矩阵 S_R、BU/OLS/WLS/MinT 投影调和、零截断区间
+│   └── mlp_model.py          # 180 维滞后特征（60 项目×3 特征）、共享 64–32 MLP
+├── tests/                    # 单元测试（19 项）
+├── experiments/
+│   ├── r10_rebuild/ … r15_baseline_audit/   # r10–r15 重建与基准审计（v1.2.0）
+│   └── statistical_hardening/               # r19–r28 统计加固与跨主体/PIT/稳健性
+├── results/                  # r10–r15 聚合指标 JSON（无项目级明细）
+└── CHANGELOG.md
 ```
 
-## 环境要求
+## 环境要求与快速开始
 
-- Python 3.9 及以上；
-- 依赖：numpy、pandas、scipy、scikit-learn、openpyxl；补充实验另用
-  statsmodels、xgboost、lightgbm（LSTM/GRU 对照可选 PyTorch），见 `requirements.txt`。
-
-安装：
+- Python 3.9+；核心依赖 numpy、pandas、scipy、scikit-learn、openpyxl；
+  补充实验使用 statsmodels、xgboost、lightgbm（PyTorch 可选），见 `requirements.txt`。
 
 ```bash
 pip install -r requirements.txt
-```
-
-## 快速开始
-
-一键运行全部实验（无需真实数据，自动生成合成面板）：
-
-```bash
-python run_experiments.py
-```
-
-运行单元测试（需安装 pytest：`pip install pytest`）：
-
-```bash
-python -m pytest
+python run_experiments.py     # 合成数据端到端示例
+python -m pytest -q           # 单元测试
 ```
 
 ## 模块与论文内容对应
 
-| 论文内容 | 对应模块 |
+| 论文内容 | 对应模块/批次 |
 |---|---|
-| 层级加总矩阵 S_R、跨层级失配度量 | `src/hierarchy.py` |
-| BU/OLS/WLS/MinT-Shrink 投影调和、λ 敏感性 | `src/hierarchy.py` |
-| 调和后保形区间与零截断 | `src/hierarchy.py` |
-| 180 维滞后特征、共享 64–32 MLP、5 种子集成 | `src/mlp_model.py` |
-| 三时点防泄露协议、信息集边界 | `src/contract_prior.py` |
-| 合同版本化基线、双层偏差分解 | `src/contract_prior.py` |
-| G1–G4 滚动原点消融 | `src/contract_prior.py` |
-| 朴素基准、MASE、DM 显著性检验 | `src/baselines.py` |
-| 分裂/分块保形、滚动原点 | `src/conformal.py` |
-| 数据快照哈希、勾稽核验 | `src/data_validation.py` |
+| 层级加总矩阵、跨层级失配、BU/OLS/WLS/MinT 调和、λ 敏感性 | `src/hierarchy.py`、`statistical_hardening/work_r19` |
+| 调和后保形、零截断、滚动/加权/非对称分位变体与校准 PIT | `src/hierarchy.py`、`src/conformal.py`、`work_r19`、`work_r23` |
+| 180 维滞后特征、共享 MLP、多种子集成 | `src/mlp_model.py` |
+| 三时点 PIT 协议、合同版本化基线、双层偏差分解、G1–G4 | `src/contract_prior.py`、`work_r19`、`work_r22`、`work_r23` |
+| 朴素/季节朴素/均值基准、MASE、DM（HAC+Harvey） | `src/baselines.py`、`work_r19` |
+| BH/Holm、TOST、时间块自助、MCS | `statistical_hardening/work_r19` |
+| 四家主体跨企业复现、时滞审计、发布计数 | `work_r21`、`work_r28_pubcounts` |
+| 异常月留一、Ridge α、LOCF 上限等稳健性 | `work_r25` |
 
-## 审稿期补充实验（r10–r15，v1.2.0）
+## 评估口径（避免误读）
 
-`experiments/` 按轮次收录重建实证、多预测器对照、机制重算与基准口径审计脚本，
-聚合结果见 `results/`，详见 [`experiments/README.md`](experiments/README.md)。
-其中 r15 将论文二朴素/季节基准统一为 8 个滚动原点、第 h 目标月单点与标准 12 月同比，
-纠正了早期路径拼接与月份索引错位；该脚本可在指定脱敏 Excel 后独立复现
-`results/r15/p2_naive_direct.json`。Word 排版、字数压缩、期刊适配与投稿回应脚本
-不属于研究复现代码，未纳入公开仓库。
+- 随机种子 `SEED=2026`（个别早期阳性对照另用种子 42，以脚本为准）。
+- 论文二主评估为 **8 个稀疏滚动原点** `[60,66,72,78,84,90,96,102]`（每 6 个月一次），
+  不是逐月滚动；小样本下 DM、自助区间与等价检验按推断不确定性解释。
+- `R_t` 为**现金到账月（入账时间戳）**；申请—批复间隔很短，批复—到账主要是正常账期，
+  不得将正常账期误判为数据泄露。
+- G4 等注入未来信息的结果是**受控前视反事实/虚高上限**，不是上线可达精度。
+- 跨主体部分为四家委托方提供并认定的结构同构脱敏主体，企业层独立单位 N=4，
+  项目—月为嵌套观测，不能写作“21600 个独立样本”。
+- λ=0.3 为事前惯例设定，未用于选参。
 
 ## 数据说明
 
-- 公开仓库**不含真实企业数据**，`.gitignore` 已排除所有 `.xlsx/.xls` 及私有目录；
-- `src/synthetic_data.py` 用固定随机种子生成结构一致的 60 项目 × 108 个月
-  （6,480 行）合成面板，保证实验流程可被读者独立复现；
-- 对接真实数据时，可在内部环境按 `data_validation` 的字段口径读取 Excel，
-  并复用 `baselines`、`conformal`、`contract_prior` 的全部函数，切分参数以
-  `config/rolling_origin.py` 为准。
+- 仓库**不含任何真实企业面板、合同/回款台账或时间戳 Excel/CSV**；`.gitignore`
+  排除 `*.xlsx/*.xls`、`data/real/`、`data/private/` 与压缩包。
+- `src/synthetic_data.py` 生成结构一致的合成面板用于无数据自测，合成数值不代表论文结论。
+- 授权数据复现：`statistical_hardening/` 等面向真实面板的脚本以 `${CASHFLOW_ROOT}`
+  占位符表示数据根；运行前替换为本地授权数据路径，或在加载处改为读取
+  `os.environ["CASHFLOW_ROOT"]`。代码内 `ENT-001~004`、`PRJ-xxx` 为不可逆匿名主键，
+  与聚合 JSON 键和结果文件名一致；论文统一称 A–D 主体，映射表不随仓库发布。
+- 聚合 JSON 仅含指标、区间与检验统计量；如个别合作主体授权范围受限，
+  以期刊补充材料或受控获取方式提供，公开范围以授权为准。
 
-## 代码可用性声明（论文用）
+## 代码可用性声明（论文用，发版后回填固定 DOI）
 
-> 本文代码与复现流程托管于 GitHub：https://github.com/sdheshutao-bit/cashflow_forecast_repo_v2
-> （最新版本 v1.1.0，归档 DOI：https://doi.org/10.5281/zenodo.25680761；
-> 概念 DOI：https://doi.org/10.5281/zenodo.25635946）。仓库包含全部源代码、
-> 单元测试、依赖清单与合成数据生成脚本；因涉及企业脱敏数据，原始数据集不公开，
-> 读者可通过合成数据复现全部实验流程。
+> 复现代码、合成数据脚本、单元测试与聚合结果托管于
+> GitHub（https://github.com/sdheshutao-bit/cashflow_forecast_repo_v2），
+> 并在 Zenodo 归档（概念 DOI：10.5281/zenodo.25635946；
+> v1.3.0 固定版本 DOI 以正式 Release 归档记录为准），采用 MIT 许可证。
+> 原始企业面板与时间戳受保密协议限制不公开；论文数值对应聚合结果与
+> `experiments/statistical_hardening/` 脚本，表号—脚本—JSON 对应见 `docs/supplement_map.csv`。
 
-## 许可证
+## 许可证与引用
 
-本项目基于 MIT 许可证发布，详见 `LICENSE`。
+MIT License，详见 `LICENSE`。引用请使用 `CITATION.cff` 与对应固定版本 DOI：
 
-## 引用
+> 和树涛, 许学斌. cashflow_forecast_repo_v2 (v1.3.0)[CP/OL]. Zenodo, 2026.
+> 概念 DOI: 10.5281/zenodo.25635946.
 
-如本仓库对您的研究有帮助，请按 `CITATION.cff` 或归档 DOI 引用，并注明版本号：
-
-> 和树涛, 许学斌. cashflow_forecast_repo_v2 (v1.1.0)[CP/OL]. Zenodo, 2026.
-> DOI: 10.5281/zenodo.25680761. https://doi.org/10.5281/zenodo.25680761
-
-历史版本 v1.0：DOI 10.5281/zenodo.25635947。
+历史版本：v1.0 DOI [10.5281/zenodo.25635947](https://doi.org/10.5281/zenodo.25635947)；
+v1.1.0 DOI [10.5281/zenodo.25680761](https://doi.org/10.5281/zenodo.25680761)。

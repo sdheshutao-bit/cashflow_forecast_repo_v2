@@ -1,0 +1,2642 @@
+{
+ "seed": 2026,
+ "orig8": [
+  60,
+  66,
+  72,
+  78,
+  84,
+  90,
+  96,
+  102
+ ],
+ "disclaimer": "小样本/重叠原点探索性推断；TOST界为预设敏感性阈值；MCS为自实现近似；不得表述为强显著性或真实审批识别。",
+ "P1": {
+  "monthly": {
+   "by_model_h": {
+    "Naive_h1": {
+     "n": 40,
+     "wape": {
+      "BU": 31.676,
+      "OLS": 31.676,
+      "WLS": 31.676,
+      "MinT": 31.676
+     },
+     "boot": {
+      "BU": {
+       "delta_WAPE_m_minus_base_pp": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "block_len": 1
+      },
+      "OLS": {
+       "delta_WAPE_m_minus_base_pp": -0.0,
+       "ci95": [
+        -0.0,
+        0.0
+       ],
+       "block_len": 1
+      },
+      "WLS": {
+       "delta_WAPE_m_minus_base_pp": -0.0,
+       "ci95": [
+        -0.0,
+        0.0
+       ],
+       "block_len": 1
+      },
+      "MinT": {
+       "delta_WAPE_m_minus_base_pp": -0.0,
+       "ci95": [
+        -0.0,
+        0.0
+       ],
+       "block_len": 1
+      }
+     },
+     "mcs": {
+      "survivor_methods": [
+       "Base",
+       "BU",
+       "OLS",
+       "WLS",
+       "MinT"
+      ],
+      "trace": [
+       {
+        "n_alive": 5,
+        "alive_local_idx": [
+         0,
+         1,
+         2,
+         3,
+         4
+        ],
+        "T_range": 0.978,
+        "p_step": 0.46,
+        "mcs_p_cum": 1.0
+       }
+      ],
+      "note": "self-implemented block-bootstrap range MCS approximation; not cross-validated against R MCS package; very low power at T=8"
+     }
+    },
+    "Ridge_h1": {
+     "n": 40,
+     "wape": {
+      "BU": 63.947,
+      "OLS": 65.94,
+      "WLS": 64.214,
+      "MinT": 64.214
+     },
+     "boot": {
+      "BU": {
+       "delta_WAPE_m_minus_base_pp": -2.026,
+       "ci95": [
+        -4.445,
+        -0.559
+       ],
+       "block_len": 1
+      },
+      "OLS": {
+       "delta_WAPE_m_minus_base_pp": -0.034,
+       "ci95": [
+        -0.084,
+        -0.007
+       ],
+       "block_len": 1
+      },
+      "WLS": {
+       "delta_WAPE_m_minus_base_pp": -1.759,
+       "ci95": [
+        -3.865,
+        -0.485
+       ],
+       "block_len": 1
+      },
+      "MinT": {
+       "delta_WAPE_m_minus_base_pp": -1.759,
+       "ci95": [
+        -3.865,
+        -0.485
+       ],
+       "block_len": 1
+      }
+     },
+     "mcs": {
+      "survivor_methods": [
+       "BU"
+      ],
+      "trace": [
+       {
+        "n_alive": 5,
+        "alive_local_idx": [
+         0,
+         1,
+         2,
+         3,
+         4
+        ],
+        "T_range": 1.95,
+        "p_step": 0.0993,
+        "mcs_p_cum": 1.0
+       },
+       {
+        "n_alive": 4,
+        "alive_local_idx": [
+         0,
+         1,
+         2,
+         3
+        ],
+        "T_range": 1.95,
+        "p_step": 0.0527,
+        "mcs_p_cum": 1.0
+       },
+       {
+        "n_alive": 3,
+        "alive_local_idx": [
+         0,
+         1,
+         2
+        ],
+        "T_range": 1.94,
+        "p_step": 0.0547,
+        "mcs_p_cum": 1.0
+       },
+       {
+        "n_alive": 2,
+        "alive_local_idx": [
+         0,
+         1
+        ],
+        "T_range": 1.933,
+        "p_step": 0.0487,
+        "mcs_p_cum": 1.0
+       },
+       {
+        "n_alive": 1,
+        "alive_local_idx": [
+         1
+        ],
+        "T_range": NaN,
+        "p_step": 0.0,
+        "mcs_p_cum": 1.0
+       }
+      ],
+      "note": "self-implemented block-bootstrap range MCS approximation; not cross-validated against R MCS package; very low power at T=8"
+     }
+    },
+    "HistGB_h1": {
+     "n": 40,
+     "wape": {
+      "BU": 51.477,
+      "OLS": 52.273,
+      "WLS": 51.658,
+      "MinT": 51.706
+     },
+     "boot": {
+      "BU": {
+       "delta_WAPE_m_minus_base_pp": -0.832,
+       "ci95": [
+        -1.632,
+        -0.154
+       ],
+       "block_len": 1
+      },
+      "OLS": {
+       "delta_WAPE_m_minus_base_pp": -0.036,
+       "ci95": [
+        -0.125,
+        0.045
+       ],
+       "block_len": 1
+      },
+      "WLS": {
+       "delta_WAPE_m_minus_base_pp": -0.651,
+       "ci95": [
+        -1.26,
+        -0.13
+       ],
+       "block_len": 1
+      },
+      "MinT": {
+       "delta_WAPE_m_minus_base_pp": -0.603,
+       "ci95": [
+        -1.219,
+        -0.076
+       ],
+       "block_len": 1
+      }
+     },
+     "mcs": {
+      "survivor_methods": [
+       "BU",
+       "WLS",
+       "MinT"
+      ],
+      "trace": [
+       {
+        "n_alive": 5,
+        "alive_local_idx": [
+         0,
+         1,
+         2,
+         3,
+         4
+        ],
+        "T_range": 2.484,
+        "p_step": 0.0553,
+        "mcs_p_cum": 1.0
+       },
+       {
+        "n_alive": 4,
+        "alive_local_idx": [
+         0,
+         1,
+         3,
+         4
+        ],
+        "T_range": 2.411,
+        "p_step": 0.0513,
+        "mcs_p_cum": 1.0
+       },
+       {
+        "n_alive": 3,
+        "alive_local_idx": [
+         1,
+         3,
+         4
+        ],
+        "T_range": 1.894,
+        "p_step": 0.1127,
+        "mcs_p_cum": 1.0
+       }
+      ],
+      "note": "self-implemented block-bootstrap range MCS approximation; not cross-validated against R MCS package; very low power at T=8"
+     }
+    },
+    "MLP_h1": {
+     "n": 40,
+     "wape": {
+      "BU": 66.613,
+      "OLS": 68.628,
+      "WLS": 67.715,
+      "MinT": 67.573
+     },
+     "boot": {
+      "BU": {
+       "delta_WAPE_m_minus_base_pp": -2.063,
+       "ci95": [
+        -4.217,
+        -0.083
+       ],
+       "block_len": 1
+      },
+      "OLS": {
+       "delta_WAPE_m_minus_base_pp": -0.048,
+       "ci95": [
+        -0.184,
+        0.074
+       ],
+       "block_len": 1
+      },
+      "WLS": {
+       "delta_WAPE_m_minus_base_pp": -0.961,
+       "ci95": [
+        -1.734,
+        -0.319
+       ],
+       "block_len": 1
+      },
+      "MinT": {
+       "delta_WAPE_m_minus_base_pp": -1.103,
+       "ci95": [
+        -1.971,
+        -0.394
+       ],
+       "block_len": 1
+      }
+     },
+     "mcs": {
+      "survivor_methods": [
+       "BU",
+       "MinT"
+      ],
+      "trace": [
+       {
+        "n_alive": 5,
+        "alive_local_idx": [
+         0,
+         1,
+         2,
+         3,
+         4
+        ],
+        "T_range": 2.936,
+        "p_step": 0.0167,
+        "mcs_p_cum": 1.0
+       },
+       {
+        "n_alive": 4,
+        "alive_local_idx": [
+         0,
+         1,
+         3,
+         4
+        ],
+        "T_range": 2.857,
+        "p_step": 0.014,
+        "mcs_p_cum": 1.0
+       },
+       {
+        "n_alive": 3,
+        "alive_local_idx": [
+         1,
+         3,
+         4
+        ],
+        "T_range": 2.792,
+        "p_step": 0.0107,
+        "mcs_p_cum": 1.0
+       },
+       {
+        "n_alive": 2,
+        "alive_local_idx": [
+         1,
+         4
+        ],
+        "T_range": 1.338,
+        "p_step": 0.1827,
+        "mcs_p_cum": 1.0
+       }
+      ],
+      "note": "self-implemented block-bootstrap range MCS approximation; not cross-validated against R MCS package; very low power at T=8"
+     }
+    },
+    "Naive_h3": {
+     "n": 38,
+     "wape": {
+      "BU": 49.362,
+      "OLS": 49.362,
+      "WLS": 49.362,
+      "MinT": 49.362
+     },
+     "boot": {
+      "BU": {
+       "delta_WAPE_m_minus_base_pp": 0.0,
+       "ci95": [
+        -0.0,
+        0.0
+       ],
+       "block_len": 3
+      },
+      "OLS": {
+       "delta_WAPE_m_minus_base_pp": -0.0,
+       "ci95": [
+        -0.0,
+        0.0
+       ],
+       "block_len": 3
+      },
+      "WLS": {
+       "delta_WAPE_m_minus_base_pp": -0.0,
+       "ci95": [
+        -0.0,
+        0.0
+       ],
+       "block_len": 3
+      },
+      "MinT": {
+       "delta_WAPE_m_minus_base_pp": -0.0,
+       "ci95": [
+        -0.0,
+        0.0
+       ],
+       "block_len": 3
+      }
+     },
+     "mcs": {
+      "survivor_methods": [
+       "Base",
+       "BU",
+       "OLS",
+       "WLS",
+       "MinT"
+      ],
+      "trace": [
+       {
+        "n_alive": 5,
+        "alive_local_idx": [
+         0,
+         1,
+         2,
+         3,
+         4
+        ],
+        "T_range": 1.192,
+        "p_step": 0.3287,
+        "mcs_p_cum": 1.0
+       }
+      ],
+      "note": "self-implemented block-bootstrap range MCS approximation; not cross-validated against R MCS package; very low power at T=8"
+     }
+    },
+    "Ridge_h3": {
+     "n": 38,
+     "wape": {
+      "BU": 59.009,
+      "OLS": 58.777,
+      "WLS": 58.964,
+      "MinT": 58.964
+     },
+     "boot": {
+      "BU": {
+       "delta_WAPE_m_minus_base_pp": 0.235,
+       "ci95": [
+        -0.0,
+        0.88
+       ],
+       "block_len": 3
+      },
+      "OLS": {
+       "delta_WAPE_m_minus_base_pp": 0.003,
+       "ci95": [
+        0.0,
+        0.011
+       ],
+       "block_len": 3
+      },
+      "WLS": {
+       "delta_WAPE_m_minus_base_pp": 0.19,
+       "ci95": [
+        0.0,
+        0.711
+       ],
+       "block_len": 3
+      },
+      "MinT": {
+       "delta_WAPE_m_minus_base_pp": 0.19,
+       "ci95": [
+        0.0,
+        0.711
+       ],
+       "block_len": 3
+      }
+     },
+     "mcs": {
+      "survivor_methods": [
+       "Base",
+       "BU",
+       "OLS",
+       "WLS"
+      ],
+      "trace": [
+       {
+        "n_alive": 5,
+        "alive_local_idx": [
+         0,
+         1,
+         2,
+         3,
+         4
+        ],
+        "T_range": 3.024,
+        "p_step": 0.0107,
+        "mcs_p_cum": 1.0
+       },
+       {
+        "n_alive": 4,
+        "alive_local_idx": [
+         0,
+         1,
+         2,
+         3
+        ],
+        "T_range": 1.067,
+        "p_step": 0.1813,
+        "mcs_p_cum": 1.0
+       }
+      ],
+      "note": "self-implemented block-bootstrap range MCS approximation; not cross-validated against R MCS package; very low power at T=8"
+     }
+    },
+    "HistGB_h3": {
+     "n": 38,
+     "wape": {
+      "BU": 53.784,
+      "OLS": 53.963,
+      "WLS": 53.832,
+      "MinT": 53.785
+     },
+     "boot": {
+      "BU": {
+       "delta_WAPE_m_minus_base_pp": -0.225,
+       "ci95": [
+        -1.215,
+        0.525
+       ],
+       "block_len": 3
+      },
+      "OLS": {
+       "delta_WAPE_m_minus_base_pp": -0.046,
+       "ci95": [
+        -0.14,
+        0.051
+       ],
+       "block_len": 3
+      },
+      "WLS": {
+       "delta_WAPE_m_minus_base_pp": -0.177,
+       "ci95": [
+        -1.04,
+        0.472
+       ],
+       "block_len": 3
+      },
+      "MinT": {
+       "delta_WAPE_m_minus_base_pp": -0.224,
+       "ci95": [
+        -1.123,
+        0.443
+       ],
+       "block_len": 3
+      }
+     },
+     "mcs": {
+      "survivor_methods": [
+       "Base",
+       "BU",
+       "OLS",
+       "WLS",
+       "MinT"
+      ],
+      "trace": [
+       {
+        "n_alive": 5,
+        "alive_local_idx": [
+         0,
+         1,
+         2,
+         3,
+         4
+        ],
+        "T_range": 1.955,
+        "p_step": 0.1647,
+        "mcs_p_cum": 1.0
+       }
+      ],
+      "note": "self-implemented block-bootstrap range MCS approximation; not cross-validated against R MCS package; very low power at T=8"
+     }
+    },
+    "MLP_h3": {
+     "n": 38,
+     "wape": {
+      "BU": 69.208,
+      "OLS": 74.631,
+      "WLS": 71.008,
+      "MinT": 70.698
+     },
+     "boot": {
+      "BU": {
+       "delta_WAPE_m_minus_base_pp": -5.903,
+       "ci95": [
+        -11.423,
+        -0.699
+       ],
+       "block_len": 3
+      },
+      "OLS": {
+       "delta_WAPE_m_minus_base_pp": -0.48,
+       "ci95": [
+        -0.977,
+        -0.119
+       ],
+       "block_len": 3
+      },
+      "WLS": {
+       "delta_WAPE_m_minus_base_pp": -4.103,
+       "ci95": [
+        -7.723,
+        -1.421
+       ],
+       "block_len": 3
+      },
+      "MinT": {
+       "delta_WAPE_m_minus_base_pp": -4.413,
+       "ci95": [
+        -8.03,
+        -1.576
+       ],
+       "block_len": 3
+      }
+     },
+     "mcs": {
+      "survivor_methods": [
+       "BU",
+       "WLS",
+       "MinT"
+      ],
+      "trace": [
+       {
+        "n_alive": 5,
+        "alive_local_idx": [
+         0,
+         1,
+         2,
+         3,
+         4
+        ],
+        "T_range": 2.977,
+        "p_step": 0.012,
+        "mcs_p_cum": 1.0
+       },
+       {
+        "n_alive": 4,
+        "alive_local_idx": [
+         0,
+         1,
+         3,
+         4
+        ],
+        "T_range": 2.942,
+        "p_step": 0.0107,
+        "mcs_p_cum": 1.0
+       },
+       {
+        "n_alive": 3,
+        "alive_local_idx": [
+         1,
+         3,
+         4
+        ],
+        "T_range": 1.574,
+        "p_step": 0.1867,
+        "mcs_p_cum": 1.0
+       }
+      ],
+      "note": "self-implemented block-bootstrap range MCS approximation; not cross-validated against R MCS package; very low power at T=8"
+     }
+    }
+   },
+   "multiplicity_main_WLS_MinT": {
+    "family": "P1学习模型(Ridge/HistGB/MLP)×h{1,3}×{WLS,MinT}",
+    "n_tests": 12,
+    "n_raw_lt_0.05": 6,
+    "n_BH_q_lt_0.05": 4,
+    "n_holm_lt_0.05": 0,
+    "rows": [
+     {
+      "freq": "monthly",
+      "h": 1,
+      "model": "Ridge",
+      "method": "WLS",
+      "n": 40,
+      "dm_stat": 1.8915,
+      "p_raw": 0.066,
+      "mean_ae_diff": 781.09,
+      "q_BH": 0.099,
+      "p_holm": 0.396
+     },
+     {
+      "freq": "monthly",
+      "h": 1,
+      "model": "Ridge",
+      "method": "MinT",
+      "n": 40,
+      "dm_stat": 1.8915,
+      "p_raw": 0.066,
+      "mean_ae_diff": 781.09,
+      "q_BH": 0.099,
+      "p_holm": 0.198
+     },
+     {
+      "freq": "monthly",
+      "h": 1,
+      "model": "HistGB",
+      "method": "WLS",
+      "n": 40,
+      "dm_stat": 2.2187,
+      "p_raw": 0.0324,
+      "mean_ae_diff": 288.98,
+      "q_BH": 0.0778,
+      "p_holm": 0.2592
+     },
+     {
+      "freq": "monthly",
+      "h": 1,
+      "model": "HistGB",
+      "method": "MinT",
+      "n": 40,
+      "dm_stat": 2.0327,
+      "p_raw": 0.0489,
+      "mean_ae_diff": 267.93,
+      "q_BH": 0.0978,
+      "p_holm": 0.1956
+     },
+     {
+      "freq": "monthly",
+      "h": 1,
+      "model": "MLP",
+      "method": "WLS",
+      "n": 40,
+      "dm_stat": 2.5269,
+      "p_raw": 0.0157,
+      "mean_ae_diff": 426.84,
+      "q_BH": 0.0471,
+      "p_holm": 0.153
+     },
+     {
+      "freq": "monthly",
+      "h": 1,
+      "model": "MLP",
+      "method": "MinT",
+      "n": 40,
+      "dm_stat": 2.6136,
+      "p_raw": 0.0127,
+      "mean_ae_diff": 489.66,
+      "q_BH": 0.0381,
+      "p_holm": 0.0678
+     },
+     {
+      "freq": "monthly",
+      "h": 3,
+      "model": "Ridge",
+      "method": "WLS",
+      "n": 38,
+      "dm_stat": -0.9754,
+      "p_raw": 0.3357,
+      "mean_ae_diff": -92.34,
+      "q_BH": 0.4028,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "monthly",
+      "h": 3,
+      "model": "Ridge",
+      "method": "MinT",
+      "n": 38,
+      "dm_stat": -0.9754,
+      "p_raw": 0.3357,
+      "mean_ae_diff": -92.34,
+      "q_BH": 0.4028,
+      "p_holm": 0.6714
+     },
+     {
+      "freq": "monthly",
+      "h": 3,
+      "model": "HistGB",
+      "method": "WLS",
+      "n": 38,
+      "dm_stat": 0.4582,
+      "p_raw": 0.6495,
+      "mean_ae_diff": 86.0,
+      "q_BH": 0.6495,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "monthly",
+      "h": 3,
+      "model": "HistGB",
+      "method": "MinT",
+      "n": 38,
+      "dm_stat": 0.565,
+      "p_raw": 0.5755,
+      "mean_ae_diff": 108.97,
+      "q_BH": 0.5755,
+      "p_holm": 0.6714
+     },
+     {
+      "freq": "monthly",
+      "h": 3,
+      "model": "MLP",
+      "method": "WLS",
+      "n": 38,
+      "dm_stat": 2.5422,
+      "p_raw": 0.0153,
+      "mean_ae_diff": 1992.7,
+      "q_BH": 0.0471,
+      "p_holm": 0.153
+     },
+     {
+      "freq": "monthly",
+      "h": 3,
+      "model": "MLP",
+      "method": "MinT",
+      "n": 38,
+      "dm_stat": 2.6658,
+      "p_raw": 0.0113,
+      "mean_ae_diff": 2143.03,
+      "q_BH": 0.0381,
+      "p_holm": 0.0678
+     }
+    ]
+   },
+   "multiplicity_mint_only": {
+    "family": "P1主假设单一算子MinT：学习模型×h{1,3}（6检验）",
+    "n_tests": 6,
+    "n_raw_lt_0.05": 3,
+    "n_BH_q_lt_0.05": 2,
+    "n_holm_lt_0.05": 0,
+    "rows": [
+     {
+      "freq": "monthly",
+      "h": 1,
+      "model": "Ridge",
+      "method": "MinT",
+      "n": 40,
+      "dm_stat": 1.8915,
+      "p_raw": 0.066,
+      "mean_ae_diff": 781.09,
+      "q_BH": 0.099,
+      "p_holm": 0.198
+     },
+     {
+      "freq": "monthly",
+      "h": 1,
+      "model": "HistGB",
+      "method": "MinT",
+      "n": 40,
+      "dm_stat": 2.0327,
+      "p_raw": 0.0489,
+      "mean_ae_diff": 267.93,
+      "q_BH": 0.0978,
+      "p_holm": 0.1956
+     },
+     {
+      "freq": "monthly",
+      "h": 1,
+      "model": "MLP",
+      "method": "MinT",
+      "n": 40,
+      "dm_stat": 2.6136,
+      "p_raw": 0.0127,
+      "mean_ae_diff": 489.66,
+      "q_BH": 0.0381,
+      "p_holm": 0.0678
+     },
+     {
+      "freq": "monthly",
+      "h": 3,
+      "model": "Ridge",
+      "method": "MinT",
+      "n": 38,
+      "dm_stat": -0.9754,
+      "p_raw": 0.3357,
+      "mean_ae_diff": -92.34,
+      "q_BH": 0.4028,
+      "p_holm": 0.6714
+     },
+     {
+      "freq": "monthly",
+      "h": 3,
+      "model": "HistGB",
+      "method": "MinT",
+      "n": 38,
+      "dm_stat": 0.565,
+      "p_raw": 0.5755,
+      "mean_ae_diff": 108.97,
+      "q_BH": 0.5755,
+      "p_holm": 0.6714
+     },
+     {
+      "freq": "monthly",
+      "h": 3,
+      "model": "MLP",
+      "method": "MinT",
+      "n": 38,
+      "dm_stat": 2.6658,
+      "p_raw": 0.0113,
+      "mean_ae_diff": 2143.03,
+      "q_BH": 0.0381,
+      "p_holm": 0.0678
+     }
+    ]
+   },
+   "multiplicity_extended": {
+    "family": "P1其余算子(BU/OLS)与Naive等扩展族",
+    "n_tests": 20,
+    "n_raw_lt_0.05": 2,
+    "n_BH_q_lt_0.05": 0,
+    "n_holm_lt_0.05": 0,
+    "rows": [
+     {
+      "freq": "monthly",
+      "h": 1,
+      "model": "Naive",
+      "method": "BU",
+      "n": 40,
+      "dm_stat": -0.0,
+      "p_raw": 1.0,
+      "mean_ae_diff": -0.0,
+      "q_BH": 1.0,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "monthly",
+      "h": 1,
+      "model": "Naive",
+      "method": "OLS",
+      "n": 40,
+      "dm_stat": 0.1967,
+      "p_raw": 0.8451,
+      "mean_ae_diff": 0.0,
+      "q_BH": 0.939,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "monthly",
+      "h": 1,
+      "model": "Naive",
+      "method": "WLS",
+      "n": 40,
+      "dm_stat": 0.8403,
+      "p_raw": 0.4059,
+      "mean_ae_diff": 0.0,
+      "q_BH": 0.6021,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "monthly",
+      "h": 1,
+      "model": "Naive",
+      "method": "MinT",
+      "n": 40,
+      "dm_stat": 0.8124,
+      "p_raw": 0.4215,
+      "mean_ae_diff": 0.0,
+      "q_BH": 0.6021,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "monthly",
+      "h": 1,
+      "model": "Ridge",
+      "method": "BU",
+      "n": 40,
+      "dm_stat": 1.894,
+      "p_raw": 0.0657,
+      "mean_ae_diff": 899.39,
+      "q_BH": 0.2804,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "monthly",
+      "h": 1,
+      "model": "Ridge",
+      "method": "OLS",
+      "n": 40,
+      "dm_stat": 1.5571,
+      "p_raw": 0.1275,
+      "mean_ae_diff": 14.9,
+      "q_BH": 0.425,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "monthly",
+      "h": 1,
+      "model": "HistGB",
+      "method": "BU",
+      "n": 40,
+      "dm_stat": 2.3133,
+      "p_raw": 0.0261,
+      "mean_ae_diff": 369.37,
+      "q_BH": 0.2804,
+      "p_holm": 0.522
+     },
+     {
+      "freq": "monthly",
+      "h": 1,
+      "model": "HistGB",
+      "method": "OLS",
+      "n": 40,
+      "dm_stat": 0.8338,
+      "p_raw": 0.4095,
+      "mean_ae_diff": 16.16,
+      "q_BH": 0.6021,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "monthly",
+      "h": 1,
+      "model": "MLP",
+      "method": "BU",
+      "n": 40,
+      "dm_stat": 1.8627,
+      "p_raw": 0.0701,
+      "mean_ae_diff": 916.12,
+      "q_BH": 0.2804,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "monthly",
+      "h": 1,
+      "model": "MLP",
+      "method": "OLS",
+      "n": 40,
+      "dm_stat": 0.729,
+      "p_raw": 0.4704,
+      "mean_ae_diff": 21.4,
+      "q_BH": 0.6272,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "monthly",
+      "h": 3,
+      "model": "Naive",
+      "method": "BU",
+      "n": 38,
+      "dm_stat": -0.0,
+      "p_raw": 1.0,
+      "mean_ae_diff": -0.0,
+      "q_BH": 1.0,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "monthly",
+      "h": 3,
+      "model": "Naive",
+      "method": "OLS",
+      "n": 38,
+      "dm_stat": 0.2298,
+      "p_raw": 0.8195,
+      "mean_ae_diff": 0.0,
+      "q_BH": 0.939,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "monthly",
+      "h": 3,
+      "model": "Naive",
+      "method": "WLS",
+      "n": 38,
+      "dm_stat": 1.0792,
+      "p_raw": 0.2875,
+      "mean_ae_diff": 0.0,
+      "q_BH": 0.6021,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "monthly",
+      "h": 3,
+      "model": "Naive",
+      "method": "MinT",
+      "n": 38,
+      "dm_stat": 1.0712,
+      "p_raw": 0.291,
+      "mean_ae_diff": 0.0,
+      "q_BH": 0.6021,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "monthly",
+      "h": 3,
+      "model": "Ridge",
+      "method": "BU",
+      "n": 38,
+      "dm_stat": -0.9754,
+      "p_raw": 0.3357,
+      "mean_ae_diff": -114.21,
+      "q_BH": 0.6021,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "monthly",
+      "h": 3,
+      "model": "Ridge",
+      "method": "OLS",
+      "n": 38,
+      "dm_stat": -0.9754,
+      "p_raw": 0.3357,
+      "mean_ae_diff": -1.41,
+      "q_BH": 0.6021,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "monthly",
+      "h": 3,
+      "model": "HistGB",
+      "method": "BU",
+      "n": 38,
+      "dm_stat": 0.5112,
+      "p_raw": 0.6122,
+      "mean_ae_diff": 109.18,
+      "q_BH": 0.7652,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "monthly",
+      "h": 3,
+      "model": "HistGB",
+      "method": "OLS",
+      "n": 38,
+      "dm_stat": 0.8312,
+      "p_raw": 0.4112,
+      "mean_ae_diff": 22.35,
+      "q_BH": 0.6021,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "monthly",
+      "h": 3,
+      "model": "MLP",
+      "method": "BU",
+      "n": 38,
+      "dm_stat": 1.9485,
+      "p_raw": 0.059,
+      "mean_ae_diff": 2866.92,
+      "q_BH": 0.2804,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "monthly",
+      "h": 3,
+      "model": "MLP",
+      "method": "OLS",
+      "n": 38,
+      "dm_stat": 2.1315,
+      "p_raw": 0.0398,
+      "mean_ae_diff": 233.16,
+      "q_BH": 0.2804,
+      "p_holm": 0.7562
+     }
+    ]
+   }
+  },
+  "quarterly": {
+   "by_model_h": {
+    "Naive_h1": {
+     "n": 14,
+     "wape": {
+      "BU": 34.599,
+      "OLS": 34.599,
+      "WLS": 34.599,
+      "MinT": 34.599
+     },
+     "boot": {
+      "BU": {
+       "delta_WAPE_m_minus_base_pp": -0.0,
+       "ci95": [
+        -0.0,
+        0.0
+       ],
+       "block_len": 1
+      },
+      "OLS": {
+       "delta_WAPE_m_minus_base_pp": -0.0,
+       "ci95": [
+        -0.0,
+        0.0
+       ],
+       "block_len": 1
+      },
+      "WLS": {
+       "delta_WAPE_m_minus_base_pp": -0.0,
+       "ci95": [
+        -0.0,
+        0.0
+       ],
+       "block_len": 1
+      },
+      "MinT": {
+       "delta_WAPE_m_minus_base_pp": -0.0,
+       "ci95": [
+        -0.0,
+        0.0
+       ],
+       "block_len": 1
+      }
+     }
+    },
+    "Ridge_h1": {
+     "n": 14,
+     "wape": {
+      "BU": 61.674,
+      "OLS": 62.555,
+      "WLS": 61.793,
+      "MinT": 61.793
+     },
+     "boot": {
+      "BU": {
+       "delta_WAPE_m_minus_base_pp": -0.892,
+       "ci95": [
+        -2.061,
+        0.0
+       ],
+       "block_len": 1
+      },
+      "OLS": {
+       "delta_WAPE_m_minus_base_pp": -0.011,
+       "ci95": [
+        -0.025,
+        0.0
+       ],
+       "block_len": 1
+      },
+      "WLS": {
+       "delta_WAPE_m_minus_base_pp": -0.773,
+       "ci95": [
+        -1.786,
+        -0.0
+       ],
+       "block_len": 1
+      },
+      "MinT": {
+       "delta_WAPE_m_minus_base_pp": -0.773,
+       "ci95": [
+        -1.786,
+        -0.0
+       ],
+       "block_len": 1
+      }
+     }
+    },
+    "HistGB_h1": {
+     "n": 14,
+     "wape": {
+      "BU": 59.766,
+      "OLS": 60.897,
+      "WLS": 59.946,
+      "MinT": 59.932
+     },
+     "boot": {
+      "BU": {
+       "delta_WAPE_m_minus_base_pp": -1.205,
+       "ci95": [
+        -3.015,
+        -0.115
+       ],
+       "block_len": 1
+      },
+      "OLS": {
+       "delta_WAPE_m_minus_base_pp": -0.074,
+       "ci95": [
+        -0.237,
+        0.046
+       ],
+       "block_len": 1
+      },
+      "WLS": {
+       "delta_WAPE_m_minus_base_pp": -1.025,
+       "ci95": [
+        -2.552,
+        -0.118
+       ],
+       "block_len": 1
+      },
+      "MinT": {
+       "delta_WAPE_m_minus_base_pp": -1.039,
+       "ci95": [
+        -2.678,
+        -0.101
+       ],
+       "block_len": 1
+      }
+     }
+    },
+    "MLP_h1": {
+     "n": 14,
+     "wape": {
+      "BU": 61.837,
+      "OLS": 63.293,
+      "WLS": 62.49,
+      "MinT": 62.355
+     },
+     "boot": {
+      "BU": {
+       "delta_WAPE_m_minus_base_pp": -1.489,
+       "ci95": [
+        -3.663,
+        -0.247
+       ],
+       "block_len": 1
+      },
+      "OLS": {
+       "delta_WAPE_m_minus_base_pp": -0.033,
+       "ci95": [
+        -0.337,
+        0.17
+       ],
+       "block_len": 1
+      },
+      "WLS": {
+       "delta_WAPE_m_minus_base_pp": -0.836,
+       "ci95": [
+        -2.012,
+        -0.165
+       ],
+       "block_len": 1
+      },
+      "MinT": {
+       "delta_WAPE_m_minus_base_pp": -0.971,
+       "ci95": [
+        -2.289,
+        -0.22
+       ],
+       "block_len": 1
+      }
+     }
+    },
+    "Naive_h3": {
+     "n": 13,
+     "wape": {
+      "BU": 35.467,
+      "OLS": 35.467,
+      "WLS": 35.467,
+      "MinT": 35.467
+     },
+     "boot": {
+      "BU": {
+       "delta_WAPE_m_minus_base_pp": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "block_len": 3
+      },
+      "OLS": {
+       "delta_WAPE_m_minus_base_pp": -0.0,
+       "ci95": [
+        -0.0,
+        0.0
+       ],
+       "block_len": 3
+      },
+      "WLS": {
+       "delta_WAPE_m_minus_base_pp": -0.0,
+       "ci95": [
+        -0.0,
+        0.0
+       ],
+       "block_len": 3
+      },
+      "MinT": {
+       "delta_WAPE_m_minus_base_pp": -0.0,
+       "ci95": [
+        -0.0,
+        0.0
+       ],
+       "block_len": 3
+      }
+     }
+    },
+    "Ridge_h3": {
+     "n": 13,
+     "wape": {
+      "BU": 56.571,
+      "OLS": 56.571,
+      "WLS": 56.571,
+      "MinT": 56.571
+     },
+     "boot": {
+      "BU": {
+       "delta_WAPE_m_minus_base_pp": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "block_len": 3
+      },
+      "OLS": {
+       "delta_WAPE_m_minus_base_pp": 0.0,
+       "ci95": [
+        -0.0,
+        0.0
+       ],
+       "block_len": 3
+      },
+      "WLS": {
+       "delta_WAPE_m_minus_base_pp": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "block_len": 3
+      },
+      "MinT": {
+       "delta_WAPE_m_minus_base_pp": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "block_len": 3
+      }
+     }
+    },
+    "HistGB_h3": {
+     "n": 13,
+     "wape": {
+      "BU": 49.972,
+      "OLS": 50.325,
+      "WLS": 50.079,
+      "MinT": 50.012
+     },
+     "boot": {
+      "BU": {
+       "delta_WAPE_m_minus_base_pp": -0.306,
+       "ci95": [
+        -1.771,
+        0.751
+       ],
+       "block_len": 3
+      },
+      "OLS": {
+       "delta_WAPE_m_minus_base_pp": 0.047,
+       "ci95": [
+        -0.053,
+        0.169
+       ],
+       "block_len": 3
+      },
+      "WLS": {
+       "delta_WAPE_m_minus_base_pp": -0.199,
+       "ci95": [
+        -1.487,
+        0.753
+       ],
+       "block_len": 3
+      },
+      "MinT": {
+       "delta_WAPE_m_minus_base_pp": -0.266,
+       "ci95": [
+        -1.614,
+        0.705
+       ],
+       "block_len": 3
+      }
+     }
+    },
+    "MLP_h3": {
+     "n": 13,
+     "wape": {
+      "BU": 66.573,
+      "OLS": 72.46,
+      "WLS": 69.272,
+      "MinT": 69.09
+     },
+     "boot": {
+      "BU": {
+       "delta_WAPE_m_minus_base_pp": -6.101,
+       "ci95": [
+        -11.811,
+        -0.422
+       ],
+       "block_len": 3
+      },
+      "OLS": {
+       "delta_WAPE_m_minus_base_pp": -0.214,
+       "ci95": [
+        -0.561,
+        0.077
+       ],
+       "block_len": 3
+      },
+      "WLS": {
+       "delta_WAPE_m_minus_base_pp": -3.402,
+       "ci95": [
+        -7.833,
+        -0.232
+       ],
+       "block_len": 3
+      },
+      "MinT": {
+       "delta_WAPE_m_minus_base_pp": -3.584,
+       "ci95": [
+        -7.745,
+        -0.241
+       ],
+       "block_len": 3
+      }
+     }
+    }
+   },
+   "multiplicity_main_WLS_MinT": {
+    "family": "P1学习模型(Ridge/HistGB/MLP)×h{1,3}×{WLS,MinT}",
+    "n_tests": 12,
+    "n_raw_lt_0.05": 1,
+    "n_BH_q_lt_0.05": 0,
+    "n_holm_lt_0.05": 0,
+    "rows": [
+     {
+      "freq": "quarterly",
+      "h": 1,
+      "model": "Ridge",
+      "method": "WLS",
+      "n": 14,
+      "dm_stat": 1.622,
+      "p_raw": 0.1288,
+      "mean_ae_diff": 402.5,
+      "q_BH": 0.1801,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 1,
+      "model": "Ridge",
+      "method": "MinT",
+      "n": 14,
+      "dm_stat": 1.622,
+      "p_raw": 0.1288,
+      "mean_ae_diff": 402.5,
+      "q_BH": 0.1703,
+      "p_holm": 0.5072
+     },
+     {
+      "freq": "quarterly",
+      "h": 1,
+      "model": "HistGB",
+      "method": "WLS",
+      "n": 14,
+      "dm_stat": 1.9821,
+      "p_raw": 0.069,
+      "mean_ae_diff": 533.19,
+      "q_BH": 0.1801,
+      "p_holm": 0.69
+     },
+     {
+      "freq": "quarterly",
+      "h": 1,
+      "model": "HistGB",
+      "method": "MinT",
+      "n": 14,
+      "dm_stat": 1.912,
+      "p_raw": 0.0782,
+      "mean_ae_diff": 540.57,
+      "q_BH": 0.1703,
+      "p_holm": 0.391
+     },
+     {
+      "freq": "quarterly",
+      "h": 1,
+      "model": "MLP",
+      "method": "WLS",
+      "n": 14,
+      "dm_stat": 2.1035,
+      "p_raw": 0.0555,
+      "mean_ae_diff": 435.06,
+      "q_BH": 0.1801,
+      "p_holm": 0.6105
+     },
+     {
+      "freq": "quarterly",
+      "h": 1,
+      "model": "MLP",
+      "method": "MinT",
+      "n": 14,
+      "dm_stat": 2.1816,
+      "p_raw": 0.0481,
+      "mean_ae_diff": 505.27,
+      "q_BH": 0.1703,
+      "p_holm": 0.2886
+     },
+     {
+      "freq": "quarterly",
+      "h": 3,
+      "model": "Ridge",
+      "method": "WLS",
+      "n": 13,
+      "dm_stat": -1.5845,
+      "p_raw": 0.1391,
+      "mean_ae_diff": -0.0,
+      "q_BH": 0.1801,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 3,
+      "model": "Ridge",
+      "method": "MinT",
+      "n": 13,
+      "dm_stat": -1.5723,
+      "p_raw": 0.1419,
+      "mean_ae_diff": -0.0,
+      "q_BH": 0.1703,
+      "p_holm": 0.5072
+     },
+     {
+      "freq": "quarterly",
+      "h": 3,
+      "model": "HistGB",
+      "method": "WLS",
+      "n": 13,
+      "dm_stat": 0.3429,
+      "p_raw": 0.7376,
+      "mean_ae_diff": 92.57,
+      "q_BH": 0.7376,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 3,
+      "model": "HistGB",
+      "method": "MinT",
+      "n": 13,
+      "dm_stat": 0.4395,
+      "p_raw": 0.6681,
+      "mean_ae_diff": 123.89,
+      "q_BH": 0.6681,
+      "p_holm": 0.6681
+     },
+     {
+      "freq": "quarterly",
+      "h": 3,
+      "model": "MLP",
+      "method": "WLS",
+      "n": 13,
+      "dm_stat": 1.5374,
+      "p_raw": 0.1501,
+      "mean_ae_diff": 1583.38,
+      "q_BH": 0.1801,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 3,
+      "model": "MLP",
+      "method": "MinT",
+      "n": 13,
+      "dm_stat": 1.6405,
+      "p_raw": 0.1268,
+      "mean_ae_diff": 1668.21,
+      "q_BH": 0.1703,
+      "p_holm": 0.5072
+     }
+    ]
+   },
+   "multiplicity_mint_only": {
+    "family": "P1主假设单一算子MinT：学习模型×h{1,3}（6检验）",
+    "n_tests": 6,
+    "n_raw_lt_0.05": 1,
+    "n_BH_q_lt_0.05": 0,
+    "n_holm_lt_0.05": 0,
+    "rows": [
+     {
+      "freq": "quarterly",
+      "h": 1,
+      "model": "Ridge",
+      "method": "MinT",
+      "n": 14,
+      "dm_stat": 1.622,
+      "p_raw": 0.1288,
+      "mean_ae_diff": 402.5,
+      "q_BH": 0.1703,
+      "p_holm": 0.5072
+     },
+     {
+      "freq": "quarterly",
+      "h": 1,
+      "model": "HistGB",
+      "method": "MinT",
+      "n": 14,
+      "dm_stat": 1.912,
+      "p_raw": 0.0782,
+      "mean_ae_diff": 540.57,
+      "q_BH": 0.1703,
+      "p_holm": 0.391
+     },
+     {
+      "freq": "quarterly",
+      "h": 1,
+      "model": "MLP",
+      "method": "MinT",
+      "n": 14,
+      "dm_stat": 2.1816,
+      "p_raw": 0.0481,
+      "mean_ae_diff": 505.27,
+      "q_BH": 0.1703,
+      "p_holm": 0.2886
+     },
+     {
+      "freq": "quarterly",
+      "h": 3,
+      "model": "Ridge",
+      "method": "MinT",
+      "n": 13,
+      "dm_stat": -1.5723,
+      "p_raw": 0.1419,
+      "mean_ae_diff": -0.0,
+      "q_BH": 0.1703,
+      "p_holm": 0.5072
+     },
+     {
+      "freq": "quarterly",
+      "h": 3,
+      "model": "HistGB",
+      "method": "MinT",
+      "n": 13,
+      "dm_stat": 0.4395,
+      "p_raw": 0.6681,
+      "mean_ae_diff": 123.89,
+      "q_BH": 0.6681,
+      "p_holm": 0.6681
+     },
+     {
+      "freq": "quarterly",
+      "h": 3,
+      "model": "MLP",
+      "method": "MinT",
+      "n": 13,
+      "dm_stat": 1.6405,
+      "p_raw": 0.1268,
+      "mean_ae_diff": 1668.21,
+      "q_BH": 0.1703,
+      "p_holm": 0.5072
+     }
+    ]
+   },
+   "multiplicity_extended": {
+    "family": "P1其余算子(BU/OLS)与Naive等扩展族",
+    "n_tests": 20,
+    "n_raw_lt_0.05": 0,
+    "n_BH_q_lt_0.05": 0,
+    "n_holm_lt_0.05": 0,
+    "rows": [
+     {
+      "freq": "quarterly",
+      "h": 1,
+      "model": "Naive",
+      "method": "BU",
+      "n": 14,
+      "dm_stat": -0.0,
+      "p_raw": 1.0,
+      "mean_ae_diff": -0.0,
+      "q_BH": 1.0,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 1,
+      "model": "Naive",
+      "method": "OLS",
+      "n": 14,
+      "dm_stat": 0.2268,
+      "p_raw": 0.8241,
+      "mean_ae_diff": 0.0,
+      "q_BH": 1.0,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 1,
+      "model": "Naive",
+      "method": "WLS",
+      "n": 14,
+      "dm_stat": 1.4375,
+      "p_raw": 0.1742,
+      "mean_ae_diff": 0.0,
+      "q_BH": 0.5106,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 1,
+      "model": "Naive",
+      "method": "MinT",
+      "n": 14,
+      "dm_stat": 1.4215,
+      "p_raw": 0.1787,
+      "mean_ae_diff": 0.0,
+      "q_BH": 0.5106,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 1,
+      "model": "Ridge",
+      "method": "BU",
+      "n": 14,
+      "dm_stat": 1.622,
+      "p_raw": 0.1288,
+      "mean_ae_diff": 464.26,
+      "q_BH": 0.5106,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 1,
+      "model": "Ridge",
+      "method": "OLS",
+      "n": 14,
+      "dm_stat": 1.622,
+      "p_raw": 0.1288,
+      "mean_ae_diff": 5.73,
+      "q_BH": 0.5106,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 1,
+      "model": "HistGB",
+      "method": "BU",
+      "n": 14,
+      "dm_stat": 1.9954,
+      "p_raw": 0.0674,
+      "mean_ae_diff": 627.23,
+      "q_BH": 0.5106,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 1,
+      "model": "HistGB",
+      "method": "OLS",
+      "n": 14,
+      "dm_stat": 1.1049,
+      "p_raw": 0.2892,
+      "mean_ae_diff": 38.44,
+      "q_BH": 0.5258,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 1,
+      "model": "MLP",
+      "method": "BU",
+      "n": 14,
+      "dm_stat": 1.9283,
+      "p_raw": 0.0759,
+      "mean_ae_diff": 774.64,
+      "q_BH": 0.5106,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 1,
+      "model": "MLP",
+      "method": "OLS",
+      "n": 14,
+      "dm_stat": 0.271,
+      "p_raw": 0.7907,
+      "mean_ae_diff": 17.1,
+      "q_BH": 1.0,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 3,
+      "model": "Naive",
+      "method": "BU",
+      "n": 13,
+      "dm_stat": -0.0,
+      "p_raw": 1.0,
+      "mean_ae_diff": -0.0,
+      "q_BH": 1.0,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 3,
+      "model": "Naive",
+      "method": "OLS",
+      "n": 13,
+      "dm_stat": 0.1388,
+      "p_raw": 0.8919,
+      "mean_ae_diff": 0.0,
+      "q_BH": 1.0,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 3,
+      "model": "Naive",
+      "method": "WLS",
+      "n": 13,
+      "dm_stat": 1.1501,
+      "p_raw": 0.2725,
+      "mean_ae_diff": 0.0,
+      "q_BH": 0.5258,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 3,
+      "model": "Naive",
+      "method": "MinT",
+      "n": 13,
+      "dm_stat": 1.1546,
+      "p_raw": 0.2707,
+      "mean_ae_diff": 0.0,
+      "q_BH": 0.5258,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 3,
+      "model": "Ridge",
+      "method": "BU",
+      "n": 13,
+      "dm_stat": -0.0,
+      "p_raw": 1.0,
+      "mean_ae_diff": -0.0,
+      "q_BH": 1.0,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 3,
+      "model": "Ridge",
+      "method": "OLS",
+      "n": 13,
+      "dm_stat": -0.0944,
+      "p_raw": 0.9263,
+      "mean_ae_diff": -0.0,
+      "q_BH": 1.0,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 3,
+      "model": "HistGB",
+      "method": "BU",
+      "n": 13,
+      "dm_stat": 0.4557,
+      "p_raw": 0.6567,
+      "mean_ae_diff": 142.35,
+      "q_BH": 1.0,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 3,
+      "model": "HistGB",
+      "method": "OLS",
+      "n": 13,
+      "dm_stat": -0.8558,
+      "p_raw": 0.4089,
+      "mean_ae_diff": -22.03,
+      "q_BH": 0.6815,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 3,
+      "model": "MLP",
+      "method": "BU",
+      "n": 13,
+      "dm_stat": 1.821,
+      "p_raw": 0.0936,
+      "mean_ae_diff": 2839.83,
+      "q_BH": 0.5106,
+      "p_holm": 1.0
+     },
+     {
+      "freq": "quarterly",
+      "h": 3,
+      "model": "MLP",
+      "method": "OLS",
+      "n": 13,
+      "dm_stat": 1.1825,
+      "p_raw": 0.2599,
+      "mean_ae_diff": 99.7,
+      "q_BH": 0.5258,
+      "p_holm": 1.0
+     }
+    ]
+   }
+  }
+ },
+ "P2_ridge": {
+  "h1": {
+   "G1": {
+    "pred": [
+     21125.79723060678,
+     25582.73120961446,
+     21450.65773099019,
+     30366.27119239918,
+     49366.180977410826,
+     89232.85562490964,
+     65752.2211654327,
+     33629.03404475585
+    ],
+    "actual": [
+     20018.38,
+     25825.100000000002,
+     206228.15,
+     18728.860000000004,
+     42397.6,
+     83696.48999999999,
+     47912.52,
+     29817.210000000003
+    ],
+    "ae": [
+     1107.4172306067776,
+     242.36879038554252,
+     184777.49226900982,
+     11637.411192399177,
+     6968.5809774108275,
+     5536.365624909653,
+     17839.7011654327,
+     3811.8240447558455
+    ],
+    "wape": 48.864,
+    "mae": 28990.15
+   },
+   "G2": {
+    "pred": [
+     20999.444688225733,
+     25518.236170708606,
+     21292.581020300182,
+     30443.691544797777,
+     49294.32210762018,
+     89603.83260271318,
+     65805.42088713181,
+     33672.63329663817
+    ],
+    "actual": [
+     20018.38,
+     25825.100000000002,
+     206228.15,
+     18728.860000000004,
+     42397.6,
+     83696.48999999999,
+     47912.52,
+     29817.210000000003
+    ],
+    "ae": [
+     981.0646882257315,
+     306.86382929139654,
+     184935.5689796998,
+     11714.831544797773,
+     6896.722107620182,
+     5907.342602713194,
+     17892.900887131815,
+     3855.423296638164
+    ],
+    "wape": 48.984,
+    "mae": 29061.34
+   },
+   "G3": {
+    "pred": [
+     21197.78235843813,
+     25835.45948759708,
+     21417.122910161237,
+     30816.072953170828,
+     48975.21407597084,
+     90425.19424887089,
+     65997.6455078504,
+     33688.593550068195
+    ],
+    "actual": [
+     20018.38,
+     25825.100000000002,
+     206228.15,
+     18728.860000000004,
+     42397.6,
+     83696.48999999999,
+     47912.52,
+     29817.210000000003
+    ],
+    "ae": [
+     1179.4023584381284,
+     10.359487597077532,
+     184811.02708983875,
+     12087.212953170823,
+     6577.614075970843,
+     6728.704248870898,
+     18085.125507850396,
+     3871.3835500681926
+    ],
+    "wape": 49.165,
+    "mae": 29168.85
+   },
+   "G4": {
+    "pred": [
+     20065.3397213973,
+     26416.272438352946,
+     218307.851198364,
+     18959.05409664019,
+     47481.88858658483,
+     85704.11951807573,
+     54277.75483398811,
+     30129.251044367156
+    ],
+    "actual": [
+     20018.38,
+     25825.100000000002,
+     206228.15,
+     18728.860000000004,
+     42397.6,
+     83696.48999999999,
+     47912.52,
+     29817.210000000003
+    ],
+    "ae": [
+     46.95972139729929,
+     591.1724383529436,
+     12079.701198363997,
+     230.1940966401853,
+     5084.288586584829,
+     2007.6295180757443,
+     6365.234833988114,
+     312.0410443671535
+    ],
+    "wape": 5.629,
+    "mae": 3339.65
+   },
+   "G3-G1": {
+    "dm_stat": -0.9753,
+    "p_raw": 0.3619,
+    "mean_ae_diff": -178.71,
+    "boot_delta_WAPE_ci95": [
+     -0.203,
+     1.043
+    ],
+    "block_len": 1,
+    "tost": {
+     "delta_point_pp": 0.3012,
+     "ci90": [
+      -0.122,
+      0.91
+     ],
+     "ci95": [
+      -0.203,
+      1.043
+     ],
+     "block_len": 1,
+     "n_boot": 5000,
+     "equiv_within_0.5pp": false,
+     "tost_approx_p_0.5pp": 0.2632,
+     "equiv_within_1.0pp": true,
+     "tost_approx_p_1.0pp": 0.033,
+     "equiv_within_2.0pp": true,
+     "tost_approx_p_2.0pp": 0.0
+    }
+   },
+   "G4-G3": {
+    "dm_stat": 1.1477,
+    "p_raw": 0.2888,
+    "mean_ae_diff": 25829.2,
+    "boot_delta_WAPE_ci95": [
+     -70.56,
+     -6.562
+    ],
+    "block_len": 1,
+    "tost": {
+     "delta_point_pp": -43.5362,
+     "ci90": [
+      -67.134,
+      -7.895
+     ],
+     "ci95": [
+      -70.56,
+      -6.562
+     ],
+     "block_len": 1,
+     "n_boot": 5000,
+     "equiv_within_0.5pp": false,
+     "tost_approx_p_0.5pp": 1.0,
+     "equiv_within_1.0pp": false,
+     "tost_approx_p_1.0pp": 1.0,
+     "equiv_within_2.0pp": false,
+     "tost_approx_p_2.0pp": 0.9998
+    }
+   },
+   "mcs_G1G2G3": {
+    "survivors": [
+     "G1",
+     "G2",
+     "G3"
+    ],
+    "trace": [
+     {
+      "n_alive": 3,
+      "alive_local_idx": [
+       0,
+       1,
+       2
+      ],
+      "T_range": 1.445,
+      "p_step": 0.2575,
+      "mcs_p_cum": 1.0
+     }
+    ],
+    "note": "self-implemented block-bootstrap range MCS approximation; not cross-validated against R MCS package; very low power at T=8"
+   }
+  },
+  "h3": {
+   "G1": {
+    "pred": [
+     21587.42242282376,
+     24208.343702173675,
+     21722.698593667632,
+     31823.563589487527,
+     57311.07006091198,
+     103273.4965639471,
+     62345.37790495336,
+     32799.44931125039
+    ],
+    "actual": [
+     21195.81,
+     26545.38,
+     13491.929999999998,
+     24944.730000000007,
+     63872.350000000006,
+     78727.54999999999,
+     38722.34,
+     24495.99000000001
+    ],
+    "ae": [
+     391.6124228237604,
+     2337.0362978263256,
+     8230.768593667633,
+     6878.83358948752,
+     6561.279939088025,
+     24545.946563947116,
+     23623.037904953366,
+     8303.459311250383
+    ],
+    "wape": 27.696,
+    "mae": 10109.0
+   },
+   "G2": {
+    "pred": [
+     21466.619609399855,
+     24167.019161854525,
+     21557.180430233944,
+     31900.389987706552,
+     56911.71982066177,
+     103933.77932912216,
+     62440.79941362439,
+     32889.716856940504
+    ],
+    "actual": [
+     21195.81,
+     26545.38,
+     13491.929999999998,
+     24944.730000000007,
+     63872.350000000006,
+     78727.54999999999,
+     38722.34,
+     24495.99000000001
+    ],
+    "ae": [
+     270.8096093998538,
+     2378.360838145476,
+     8065.250430233946,
+     6955.6599877065455,
+     6960.630179338237,
+     25206.229329122172,
+     23718.45941362439,
+     8393.726856940495
+    ],
+    "wape": 28.065,
+    "mae": 10243.64
+   },
+   "G3": {
+    "pred": [
+     22073.62298801706,
+     25068.811073911915,
+     21969.349949575637,
+     31571.27564895455,
+     56484.23558411422,
+     104888.94922044197,
+     62388.175461611485,
+     32560.88288829803
+    ],
+    "actual": [
+     21195.81,
+     26545.38,
+     13491.929999999998,
+     24944.730000000007,
+     63872.350000000006,
+     78727.54999999999,
+     38722.34,
+     24495.99000000001
+    ],
+    "ae": [
+     877.81298801706,
+     1476.5689260880863,
+     8477.419949575638,
+     6626.545648954543,
+     7388.114415885786,
+     26161.399220441977,
+     23665.83546161149,
+     8064.892888298022
+    ],
+    "wape": 28.336,
+    "mae": 10342.32
+   },
+   "G4": {
+    "pred": [
+     21066.39665781953,
+     26355.30044841798,
+     13581.097147006752,
+     24867.060651368647,
+     61382.57640630571,
+     85056.47977872341,
+     41163.927269207794,
+     24338.933517908827
+    ],
+    "actual": [
+     21195.81,
+     26545.38,
+     13491.929999999998,
+     24944.730000000007,
+     63872.350000000006,
+     78727.54999999999,
+     38722.34,
+     24495.99000000001
+    ],
+    "ae": [
+     129.41334218047268,
+     190.07955158202094,
+     89.16714700675402,
+     77.66934863135975,
+     2489.773593694299,
+     6328.9297787234245,
+     2441.5872692077974,
+     157.05648209118226
+    ],
+    "wape": 4.077,
+    "mae": 1487.96
+   },
+   "G3-G1": {
+    "dm_stat": -0.9597,
+    "p_raw": 0.3692,
+    "mean_ae_diff": -233.33,
+    "boot_delta_WAPE_ci95": [
+     -0.845,
+     1.334
+    ],
+    "block_len": 3,
+    "tost": {
+     "delta_point_pp": 0.6393,
+     "ci90": [
+      -0.673,
+      1.246
+     ],
+     "ci95": [
+      -0.845,
+      1.334
+     ],
+     "block_len": 3,
+     "n_boot": 5000,
+     "equiv_within_0.5pp": false,
+     "tost_approx_p_0.5pp": 0.5808,
+     "equiv_within_1.0pp": false,
+     "tost_approx_p_1.0pp": 0.2106,
+     "equiv_within_2.0pp": true,
+     "tost_approx_p_2.0pp": 0.0
+    }
+   },
+   "G4-G3": {
+    "dm_stat": 1.963,
+    "p_raw": 0.0904,
+    "mean_ae_diff": 8854.36,
+    "boot_delta_WAPE_ci95": [
+     -34.874,
+     -15.247
+    ],
+    "block_len": 3,
+    "tost": {
+     "delta_point_pp": -24.2589,
+     "ci90": [
+      -32.753,
+      -16.029
+     ],
+     "ci95": [
+      -34.874,
+      -15.247
+     ],
+     "block_len": 3,
+     "n_boot": 5000,
+     "equiv_within_0.5pp": false,
+     "tost_approx_p_0.5pp": 1.0,
+     "equiv_within_1.0pp": false,
+     "tost_approx_p_1.0pp": 1.0,
+     "equiv_within_2.0pp": false,
+     "tost_approx_p_2.0pp": 1.0
+    }
+   },
+   "mcs_G1G2G3": {
+    "survivors": [
+     "G1",
+     "G2",
+     "G3"
+    ],
+    "trace": [
+     {
+      "n_alive": 3,
+      "alive_local_idx": [
+       0,
+       1,
+       2
+      ],
+      "T_range": 1.257,
+      "p_step": 0.34,
+      "mcs_p_cum": 1.0
+     }
+    ],
+    "note": "self-implemented block-bootstrap range MCS approximation; not cross-validated against R MCS package; very low power at T=8"
+   }
+  }
+ },
+ "P2_BH_from_existing_json": {
+  "n_tests": 20,
+  "n_raw_lt_0.05": 0,
+  "n_BH_q_lt_0.05": 0,
+  "rows": [
+   {
+    "family": "p2_models_json",
+    "model": "Ridge",
+    "h": 1,
+    "comparison": "G3-G1",
+    "dm_stat": -0.975,
+    "p_raw": 0.3619,
+    "q_BH": 0.5132,
+    "p_holm": 1.0
+   },
+   {
+    "family": "p2_models_json",
+    "model": "Ridge",
+    "h": 1,
+    "comparison": "G4-G3",
+    "dm_stat": 1.148,
+    "p_raw": 0.2888,
+    "q_BH": 0.5132,
+    "p_holm": 1.0
+   },
+   {
+    "family": "p2_models_json",
+    "model": "Ridge",
+    "h": 3,
+    "comparison": "G3-G1",
+    "dm_stat": -0.96,
+    "p_raw": 0.3692,
+    "q_BH": 0.5132,
+    "p_holm": 1.0
+   },
+   {
+    "family": "p2_models_json",
+    "model": "Ridge",
+    "h": 3,
+    "comparison": "G4-G3",
+    "dm_stat": 1.963,
+    "p_raw": 0.0904,
+    "q_BH": 0.5132,
+    "p_holm": 1.0
+   },
+   {
+    "family": "p2_models_json",
+    "model": "Lasso",
+    "h": 1,
+    "comparison": "G3-G1",
+    "dm_stat": -1.154,
+    "p_raw": 0.2865,
+    "q_BH": 0.5132,
+    "p_holm": 1.0
+   },
+   {
+    "family": "p2_models_json",
+    "model": "Lasso",
+    "h": 1,
+    "comparison": "G4-G3",
+    "dm_stat": 1.151,
+    "p_raw": 0.2876,
+    "q_BH": 0.5132,
+    "p_holm": 1.0
+   },
+   {
+    "family": "p2_models_json",
+    "model": "Lasso",
+    "h": 3,
+    "comparison": "G3-G1",
+    "dm_stat": -0.981,
+    "p_raw": 0.3594,
+    "q_BH": 0.5132,
+    "p_holm": 1.0
+   },
+   {
+    "family": "p2_models_json",
+    "model": "Lasso",
+    "h": 3,
+    "comparison": "G4-G3",
+    "dm_stat": 1.991,
+    "p_raw": 0.0868,
+    "q_BH": 0.5132,
+    "p_holm": 1.0
+   },
+   {
+    "family": "p2_models_json",
+    "model": "RF",
+    "h": 1,
+    "comparison": "G3-G1",
+    "dm_stat": -1.651,
+    "p_raw": 0.1427,
+    "q_BH": 0.5132,
+    "p_holm": 1.0
+   },
+   {
+    "family": "p2_models_json",
+    "model": "RF",
+    "h": 1,
+    "comparison": "G4-G3",
+    "dm_stat": 1.99,
+    "p_raw": 0.0869,
+    "q_BH": 0.5132,
+    "p_holm": 1.0
+   },
+   {
+    "family": "p2_models_json",
+    "model": "RF",
+    "h": 3,
+    "comparison": "G3-G1",
+    "dm_stat": -1.47,
+    "p_raw": 0.1851,
+    "q_BH": 0.5132,
+    "p_holm": 1.0
+   },
+   {
+    "family": "p2_models_json",
+    "model": "RF",
+    "h": 3,
+    "comparison": "G4-G3",
+    "dm_stat": 1.623,
+    "p_raw": 0.1485,
+    "q_BH": 0.5132,
+    "p_holm": 1.0
+   },
+   {
+    "family": "p2_models_json",
+    "model": "HistGB",
+    "h": 1,
+    "comparison": "G3-G1",
+    "dm_stat": -0.757,
+    "p_raw": 0.4737,
+    "q_BH": 0.5581,
+    "p_holm": 1.0
+   },
+   {
+    "family": "p2_models_json",
+    "model": "HistGB",
+    "h": 1,
+    "comparison": "G4-G3",
+    "dm_stat": 1.256,
+    "p_raw": 0.2493,
+    "q_BH": 0.5132,
+    "p_holm": 1.0
+   },
+   {
+    "family": "p2_models_json",
+    "model": "HistGB",
+    "h": 3,
+    "comparison": "G3-G1",
+    "dm_stat": -0.756,
+    "p_raw": 0.4744,
+    "q_BH": 0.5581,
+    "p_holm": 1.0
+   },
+   {
+    "family": "p2_models_json",
+    "model": "HistGB",
+    "h": 3,
+    "comparison": "G4-G3",
+    "dm_stat": 1.168,
+    "p_raw": 0.2809,
+    "q_BH": 0.5132,
+    "p_holm": 1.0
+   },
+   {
+    "family": "p2_models_json",
+    "model": "LGB",
+    "h": 1,
+    "comparison": "G3-G1",
+    "dm_stat": -0.927,
+    "p_raw": 0.3849,
+    "q_BH": 0.5132,
+    "p_holm": 1.0
+   },
+   {
+    "family": "p2_models_json",
+    "model": "LGB",
+    "h": 1,
+    "comparison": "G4-G3",
+    "dm_stat": 0.186,
+    "p_raw": 0.8576,
+    "q_BH": 0.8576,
+    "p_holm": 1.0
+   },
+   {
+    "family": "p2_models_json",
+    "model": "LGB",
+    "h": 3,
+    "comparison": "G3-G1",
+    "dm_stat": -0.478,
+    "p_raw": 0.6475,
+    "q_BH": 0.7194,
+    "p_holm": 1.0
+   },
+   {
+    "family": "p2_models_json",
+    "model": "LGB",
+    "h": 3,
+    "comparison": "G4-G3",
+    "dm_stat": 0.305,
+    "p_raw": 0.7689,
+    "q_BH": 0.8094,
+    "p_holm": 1.0
+   }
+  ]
+ }
+}

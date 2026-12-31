@@ -11,7 +11,7 @@ import pandas as pd
 from sklearn.neural_network import MLPRegressor
 from scipy import stats
 
-REAL = ("/home/user/.doubao/agent_mode/workspace/.sessions/841204268537858/"
+REAL = ("${HOME}/.doubao/agent_mode/workspace/.sessions/841204268537858/"
         "attachments/企业A档60项目9年数据集(6480行)真实数据.xlsx")
 L = 6                 # 滞后阶数
 SEEDS = [42, 43, 44, 45, 46]

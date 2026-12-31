@@ -1,0 +1,299 @@
+{
+ "meta": {
+  "origins": [
+   60,
+   66,
+   72,
+   78,
+   84,
+   90,
+   96,
+   102
+  ],
+  "model": "Ridge(alpha=1)",
+  "seed": 2026,
+  "note": "受控合成注入/字段缺失代理；非可达精度、非真实时滞"
+ },
+ "dose_response": {
+  "h1": {
+   "G3_clean": {
+    "wape": 49.165,
+    "mae": 29168.85,
+    "pred_sum": 338353.1,
+    "actual_sum": 474624.3
+   },
+   "R_alpha_0.25": {
+    "wape": 0.048,
+    "mae": 28.23,
+    "pred_sum": 474427.9,
+    "actual_sum": 474624.3
+   },
+   "R_alpha_0.5": {
+    "wape": 0.048,
+    "mae": 28.23,
+    "pred_sum": 474427.9,
+    "actual_sum": 474624.3
+   },
+   "R_alpha_0.75": {
+    "wape": 0.048,
+    "mae": 28.23,
+    "pred_sum": 474427.9,
+    "actual_sum": 474624.3
+   },
+   "R_alpha_1.0": {
+    "wape": 0.048,
+    "mae": 28.23,
+    "pred_sum": 474427.9,
+    "actual_sum": 474624.3
+   },
+   "R_noise_0.1": {
+    "wape": 2.435,
+    "mae": 1444.49,
+    "pred_sum": 465358.5,
+    "actual_sum": 474624.3
+   },
+   "R_noise_0.25": {
+    "wape": 10.819,
+    "mae": 6418.93,
+    "pred_sum": 432891.3,
+    "actual_sum": 474624.3
+   },
+   "R_noise_0.5": {
+    "wape": 25.048,
+    "mae": 14860.49,
+    "pred_sum": 382857.5,
+    "actual_sum": 474624.3
+   },
+   "R_noise_1.0": {
+    "wape": 38.377,
+    "mae": 22768.32,
+    "pred_sum": 346797.0,
+    "actual_sum": 474624.3
+   },
+   "C_alpha_0.25": {
+    "wape": 5.629,
+    "mae": 3339.65,
+    "pred_sum": 501341.5,
+    "actual_sum": 474624.3
+   },
+   "C_alpha_0.5": {
+    "wape": 5.629,
+    "mae": 3339.65,
+    "pred_sum": 501341.5,
+    "actual_sum": 474624.3
+   },
+   "C_alpha_0.75": {
+    "wape": 5.629,
+    "mae": 3339.65,
+    "pred_sum": 501341.5,
+    "actual_sum": 474624.3
+   },
+   "C_alpha_1.0": {
+    "wape": 5.629,
+    "mae": 3339.65,
+    "pred_sum": 501341.5,
+    "actual_sum": 474624.3
+   },
+   "C_mean_k1": {
+    "wape": 5.629,
+    "mae": 3339.65,
+    "pred_sum": 501341.5,
+    "actual_sum": 474624.3
+   },
+   "C_mean_k3": {
+    "wape": 43.068,
+    "mae": 25551.38,
+    "pred_sum": 301578.6,
+    "actual_sum": 474624.3
+   },
+   "C_mean_k6": {
+    "wape": 48.859,
+    "mae": 28987.24,
+    "pred_sum": 319359.1,
+    "actual_sum": 474624.3
+   }
+  },
+  "h3": {
+   "G3_clean": {
+    "wape": 28.336,
+    "mae": 10342.32,
+    "pred_sum": 357005.3,
+    "actual_sum": 291996.1
+   },
+   "R_alpha_0.25": {
+    "wape": 0.01,
+    "mae": 3.66,
+    "pred_sum": 292019.4,
+    "actual_sum": 291996.1
+   },
+   "R_alpha_0.5": {
+    "wape": 0.01,
+    "mae": 3.66,
+    "pred_sum": 292019.4,
+    "actual_sum": 291996.1
+   },
+   "R_alpha_0.75": {
+    "wape": 0.01,
+    "mae": 3.66,
+    "pred_sum": 292019.4,
+    "actual_sum": 291996.1
+   },
+   "R_alpha_1.0": {
+    "wape": 0.01,
+    "mae": 3.66,
+    "pred_sum": 292019.4,
+    "actual_sum": 291996.1
+   },
+   "R_noise_0.1": {
+    "wape": 1.021,
+    "mae": 372.65,
+    "pred_sum": 292131.8,
+    "actual_sum": 291996.1
+   },
+   "R_noise_0.25": {
+    "wape": 2.847,
+    "mae": 1039.08,
+    "pred_sum": 296206.9,
+    "actual_sum": 291996.1
+   },
+   "R_noise_0.5": {
+    "wape": 6.993,
+    "mae": 2552.55,
+    "pred_sum": 308867.1,
+    "actual_sum": 291996.1
+   },
+   "R_noise_1.0": {
+    "wape": 15.777,
+    "mae": 5758.62,
+    "pred_sum": 330189.8,
+    "actual_sum": 291996.1
+   },
+   "C_alpha_0.25": {
+    "wape": 4.077,
+    "mae": 1487.96,
+    "pred_sum": 297811.8,
+    "actual_sum": 291996.1
+   },
+   "C_alpha_0.5": {
+    "wape": 4.077,
+    "mae": 1487.96,
+    "pred_sum": 297811.8,
+    "actual_sum": 291996.1
+   },
+   "C_alpha_0.75": {
+    "wape": 4.077,
+    "mae": 1487.96,
+    "pred_sum": 297811.8,
+    "actual_sum": 291996.1
+   },
+   "C_alpha_1.0": {
+    "wape": 4.077,
+    "mae": 1487.96,
+    "pred_sum": 297811.8,
+    "actual_sum": 291996.1
+   },
+   "C_mean_k1": {
+    "wape": 4.077,
+    "mae": 1487.96,
+    "pred_sum": 297811.8,
+    "actual_sum": 291996.1
+   },
+   "C_mean_k3": {
+    "wape": 13.772,
+    "mae": 5026.58,
+    "pred_sum": 324743.3,
+    "actual_sum": 291996.1
+   },
+   "C_mean_k6": {
+    "wape": 24.88,
+    "mae": 9080.97,
+    "pred_sum": 355871.1,
+    "actual_sum": 291996.1
+   }
+  }
+ },
+ "field_mask": {
+  "h1": {
+   "G3_full": {
+    "wape": 49.165,
+    "mae": 29168.85,
+    "pred_sum": 338353.1,
+    "actual_sum": 474624.3
+   },
+   "mask_C_lag0": {
+    "wape": 49.471,
+    "mae": 29349.93,
+    "pred_sum": 339795.5,
+    "actual_sum": 474624.3
+   },
+   "mask_C_lag1": {
+    "wape": 50.471,
+    "mae": 29943.42,
+    "pred_sum": 344498.4,
+    "actual_sum": 474624.3
+   },
+   "mask_D_rollmean3": {
+    "wape": 49.071,
+    "mae": 29112.63,
+    "pred_sum": 337931.1,
+    "actual_sum": 474624.3
+   },
+   "mask_R_lag1": {
+    "wape": 46.611,
+    "mae": 27653.63,
+    "pred_sum": 325301.8,
+    "actual_sum": 474624.3
+   },
+   "mask_all_contract_prior": {
+    "wape": 50.43,
+    "mae": 29919.19,
+    "pred_sum": 343771.0,
+    "actual_sum": 474624.3
+   }
+  },
+  "h3": {
+   "G3_full": {
+    "wape": 28.336,
+    "mae": 10342.32,
+    "pred_sum": 357005.3,
+    "actual_sum": 291996.1
+   },
+   "mask_C_lag0": {
+    "wape": 27.777,
+    "mae": 10138.51,
+    "pred_sum": 354206.7,
+    "actual_sum": 291996.1
+   },
+   "mask_C_lag1": {
+    "wape": 28.133,
+    "mae": 10268.56,
+    "pred_sum": 357987.6,
+    "actual_sum": 291996.1
+   },
+   "mask_D_rollmean3": {
+    "wape": 28.21,
+    "mae": 10296.36,
+    "pred_sum": 356584.6,
+    "actual_sum": 291996.1
+   },
+   "mask_R_lag1": {
+    "wape": 21.24,
+    "mae": 7752.46,
+    "pred_sum": 336035.0,
+    "actual_sum": 291996.1
+   },
+   "mask_all_contract_prior": {
+    "wape": 27.24,
+    "mae": 9942.54,
+    "pred_sum": 354246.2,
+    "actual_sum": 291996.1
+   }
+  }
+ },
+ "interpretation_warnings": [
+  "R_alpha_* 与 C_alpha_* 为目标/合同的线性缩放混合；StandardScaler 标准化与 Ridge 线性可反缩放使 alpha 不改变拟合，故这些键不构成剂量-响应证据，已弃用，不得引用为单调曲线。",
+  "有效梯度为 R_noise_*（注入未来值的噪声标准差）与 C_mean_k*（未来合同被 k 期均值平滑的窗口）；二者均为受控合成反事实。",
+  "field_mask_* 仅在预测行以训练中位数填充、训练集缺失机制不一致，属分布偏移下的探索性压力测试；R_lag1 填充后 WAPE 下降不能解释为该字段无用或延迟无害，需训练期同步 mask augmentation 与多重采样后再评估。",
+  "所有注入/遮蔽均不包含真实申请-批复-入账时间戳，不代表真实审批时滞或可实现精度。"
+ ]
+}

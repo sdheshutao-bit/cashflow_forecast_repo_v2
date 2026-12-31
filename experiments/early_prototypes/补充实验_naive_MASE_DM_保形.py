@@ -229,7 +229,7 @@ def main():
     # USE_DEMO=True  : 用合成序列演示，无需任何外部文件，切分 72/12/24；
     # USE_DEMO=False : 读取真实 Excel 的企业层月度汇总，切分 72/12/18（前 6 月用于回溯）。
     USE_DEMO = False
-    REAL_FILE = ("/home/user/.doubao/agent_mode/workspace/.sessions/841204268537858/"
+    REAL_FILE = ("${HOME}/.doubao/agent_mode/workspace/.sessions/841204268537858/"
                  "attachments/企业A档60项目9年数据集(6480行)真实数据.xlsx")
 
     if USE_DEMO:

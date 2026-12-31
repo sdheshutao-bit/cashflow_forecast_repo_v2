@@ -1,0 +1,855 @@
+{
+ "seed": 2026,
+ "orig8": [
+  60,
+  66,
+  72,
+  78,
+  84,
+  90,
+  96,
+  102
+ ],
+ "delta_pp": [
+  0.5,
+  1.0,
+  2.0
+ ],
+ "note": "4主体；项目-月嵌套非独立样本；8重叠原点探索性；G4受控前视反事实。",
+ "files": {
+  "ENT-001": {
+   "pred_md5": "c53ebd6525f1c99cf109b863d738fbe7",
+   "ts_md5": "a0c9cb60934e5a894d691e2e02b2f1d1"
+  },
+  "ENT-002": {
+   "pred_md5": "c7a78c30b5fa75b0044234eb3fe9508c",
+   "ts_md5": "c7a78c30b5fa75b0044234eb3fe9508c"
+  },
+  "ENT-003": {
+   "pred_md5": "c7a78c30b5fa75b0044234eb3fe9508c",
+   "ts_md5": "c7a78c30b5fa75b0044234eb3fe9508c"
+  },
+  "ENT-004": {
+   "pred_md5": "c7a78c30b5fa75b0044234eb3fe9508c",
+   "ts_md5": "c7a78c30b5fa75b0044234eb3fe9508c"
+  }
+ },
+ "descriptive": {
+  "ENT-001": {
+   "n_projects": 60,
+   "n_rows": 6480,
+   "groups": {
+    "华东区域项目群": 2160,
+    "华南区域项目群": 2160,
+    "海外EPC项目群": 2160
+   },
+   "R_total_wan": 3641126.1,
+   "R_month_mean_wan": 561.9,
+   "contract_mean_wan": 54678.9,
+   "pay_lag_months": {
+    "1": 29,
+    "2": 31
+   },
+   "lag_median_days": {
+    "apply_approve": 5.2,
+    "approve_post": 51.5,
+    "post_publish": 2.1,
+    "apply_publish": 61.1
+   },
+   "publish_month_offset": {
+    "1": 2277,
+    "2": 3311,
+    "3": 892
+   },
+   "change_events": 0,
+   "reconcile_max_absdiff_wan": 0.0
+  },
+  "ENT-002": {
+   "n_projects": 60,
+   "n_rows": 7200,
+   "groups": {
+    "华东区域项目群": 2400,
+    "华南区域项目群": 2400,
+    "海外EPC项目群": 2400
+   },
+   "R_total_wan": 3673372.2,
+   "R_month_mean_wan": 510.2,
+   "contract_mean_wan": 70213.9,
+   "pay_lag_months": {
+    "1": 27,
+    "2": 33
+   },
+   "lag_median_days": {
+    "apply_approve": 5.2,
+    "approve_post": 53.9,
+    "post_publish": 2.1,
+    "apply_publish": 63.8
+   },
+   "publish_month_offset": {
+    "1": 2375,
+    "2": 3793,
+    "3": 1032
+   },
+   "change_events": 0,
+   "reconcile_max_absdiff_wan": 0.0
+  },
+  "ENT-003": {
+   "n_projects": 60,
+   "n_rows": 7200,
+   "groups": {
+    "华东区域项目群": 2400,
+    "华南区域项目群": 2400,
+    "海外EPC项目群": 2400
+   },
+   "R_total_wan": 3352320.0,
+   "R_month_mean_wan": 465.6,
+   "contract_mean_wan": 63732.1,
+   "pay_lag_months": {
+    "1": 28,
+    "2": 32
+   },
+   "lag_median_days": {
+    "apply_approve": 5.2,
+    "approve_post": 53.1,
+    "post_publish": 2.1,
+    "apply_publish": 62.6
+   },
+   "publish_month_offset": {
+    "1": 2416,
+    "2": 3794,
+    "3": 990
+   },
+   "change_events": 0,
+   "reconcile_max_absdiff_wan": 0.0
+  },
+  "ENT-004": {
+   "n_projects": 60,
+   "n_rows": 7200,
+   "groups": {
+    "华东区域项目群": 2400,
+    "华南区域项目群": 2400,
+    "海外EPC项目群": 2400
+   },
+   "R_total_wan": 2599525.5,
+   "R_month_mean_wan": 361.0,
+   "contract_mean_wan": 50254.4,
+   "pay_lag_months": {
+    "1": 16,
+    "2": 44
+   },
+   "lag_median_days": {
+    "apply_approve": 5.2,
+    "approve_post": 62.1,
+    "post_publish": 2.1,
+    "apply_publish": 71.1
+   },
+   "publish_month_offset": {
+    "1": 1404,
+    "2": 4312,
+    "3": 1484
+   },
+   "change_events": 0,
+   "reconcile_max_absdiff_wan": 0.0
+  }
+ },
+ "p2_ridge": {
+  "ENT-001": {
+   "n_rows": 6480,
+   "n_projects": 60,
+   "months": [
+    1,
+    108
+   ],
+   "groups": [
+    "华东区域项目群",
+    "华南区域项目群",
+    "海外EPC项目群"
+   ],
+   "h1": {
+    "G1": {
+     "wape": 48.864,
+     "mae": 28990.15
+    },
+    "G2": {
+     "wape": 48.984,
+     "mae": 29061.34
+    },
+    "G3": {
+     "wape": 49.165,
+     "mae": 29168.85
+    },
+    "G4": {
+     "wape": 5.629,
+     "mae": 3339.65
+    },
+    "G3-G1": {
+     "dm_stat": -0.9753,
+     "p_raw": 0.3619,
+     "boot_ci95": [
+      -0.203,
+      1.043
+     ],
+     "block_len": 1,
+     "tost": {
+      "delta_point_pp": 0.3012,
+      "ci90": [
+       -0.122,
+       0.91
+      ],
+      "ci95": [
+       -0.203,
+       1.043
+      ],
+      "block_len": 1,
+      "n_boot": 5000,
+      "equiv_within_0.5pp": false,
+      "tost_approx_p_0.5pp": 0.2632,
+      "equiv_within_1.0pp": true,
+      "tost_approx_p_1.0pp": 0.033,
+      "equiv_within_2.0pp": true,
+      "tost_approx_p_2.0pp": 0.0
+     }
+    },
+    "G4-G3": {
+     "dm_stat": 1.1477,
+     "p_raw": 0.2888,
+     "boot_ci95": [
+      -70.56,
+      -6.562
+     ],
+     "block_len": 1,
+     "tost": {
+      "delta_point_pp": -43.5362,
+      "ci90": [
+       -67.134,
+       -7.895
+      ],
+      "ci95": [
+       -70.56,
+       -6.562
+      ],
+      "block_len": 1,
+      "n_boot": 5000,
+      "equiv_within_0.5pp": false,
+      "tost_approx_p_0.5pp": 1.0,
+      "equiv_within_1.0pp": false,
+      "tost_approx_p_1.0pp": 1.0,
+      "equiv_within_2.0pp": false,
+      "tost_approx_p_2.0pp": 0.9998
+     }
+    },
+    "mcs_G1G2G3": {
+     "survivors": [
+      "G1",
+      "G2",
+      "G3"
+     ],
+     "note": "self-implemented block-bootstrap range MCS approximation; not cross-validated against R MCS package; very low power at T=8"
+    }
+   },
+   "h3": {
+    "G1": {
+     "wape": 27.696,
+     "mae": 10109.0
+    },
+    "G2": {
+     "wape": 28.065,
+     "mae": 10243.64
+    },
+    "G3": {
+     "wape": 28.336,
+     "mae": 10342.32
+    },
+    "G4": {
+     "wape": 4.077,
+     "mae": 1487.96
+    },
+    "G3-G1": {
+     "dm_stat": -0.9597,
+     "p_raw": 0.3692,
+     "boot_ci95": [
+      -0.845,
+      1.334
+     ],
+     "block_len": 3,
+     "tost": {
+      "delta_point_pp": 0.6393,
+      "ci90": [
+       -0.673,
+       1.246
+      ],
+      "ci95": [
+       -0.845,
+       1.334
+      ],
+      "block_len": 3,
+      "n_boot": 5000,
+      "equiv_within_0.5pp": false,
+      "tost_approx_p_0.5pp": 0.5808,
+      "equiv_within_1.0pp": false,
+      "tost_approx_p_1.0pp": 0.2106,
+      "equiv_within_2.0pp": true,
+      "tost_approx_p_2.0pp": 0.0
+     }
+    },
+    "G4-G3": {
+     "dm_stat": 1.963,
+     "p_raw": 0.0904,
+     "boot_ci95": [
+      -34.874,
+      -15.247
+     ],
+     "block_len": 3,
+     "tost": {
+      "delta_point_pp": -24.2589,
+      "ci90": [
+       -32.753,
+       -16.029
+      ],
+      "ci95": [
+       -34.874,
+       -15.247
+      ],
+      "block_len": 3,
+      "n_boot": 5000,
+      "equiv_within_0.5pp": false,
+      "tost_approx_p_0.5pp": 1.0,
+      "equiv_within_1.0pp": false,
+      "tost_approx_p_1.0pp": 1.0,
+      "equiv_within_2.0pp": false,
+      "tost_approx_p_2.0pp": 1.0
+     }
+    },
+    "mcs_G1G2G3": {
+     "survivors": [
+      "G1",
+      "G2",
+      "G3"
+     ],
+     "note": "self-implemented block-bootstrap range MCS approximation; not cross-validated against R MCS package; very low power at T=8"
+    }
+   }
+  },
+  "ENT-002": {
+   "n_rows": 7200,
+   "n_projects": 60,
+   "months": [
+    1,
+    120
+   ],
+   "groups": [
+    "华东区域项目群",
+    "华南区域项目群",
+    "海外EPC项目群"
+   ],
+   "h1": {
+    "G1": {
+     "wape": 7.608,
+     "mae": 2696.41
+    },
+    "G2": {
+     "wape": 7.858,
+     "mae": 2785.04
+    },
+    "G3": {
+     "wape": 6.957,
+     "mae": 2465.68
+    },
+    "G4": {
+     "wape": 0.503,
+     "mae": 178.38
+    },
+    "G3-G1": {
+     "dm_stat": 0.7301,
+     "p_raw": 0.4891,
+     "boot_ci95": [
+      -2.069,
+      1.091
+     ],
+     "block_len": 1,
+     "tost": {
+      "delta_point_pp": -0.651,
+      "ci90": [
+       -1.727,
+       0.549
+      ],
+      "ci95": [
+       -2.069,
+       1.091
+      ],
+      "block_len": 1,
+      "n_boot": 5000,
+      "equiv_within_0.5pp": false,
+      "tost_approx_p_0.5pp": 0.6274,
+      "equiv_within_1.0pp": false,
+      "tost_approx_p_1.0pp": 0.3598,
+      "equiv_within_2.0pp": true,
+      "tost_approx_p_2.0pp": 0.0306
+     }
+    },
+    "G4-G3": {
+     "dm_stat": 3.3654,
+     "p_raw": 0.012,
+     "boot_ci95": [
+      -10.792,
+      -3.023
+     ],
+     "block_len": 1,
+     "tost": {
+      "delta_point_pp": -6.4536,
+      "ci90": [
+       -9.829,
+       -3.473
+      ],
+      "ci95": [
+       -10.792,
+       -3.023
+      ],
+      "block_len": 1,
+      "n_boot": 5000,
+      "equiv_within_0.5pp": false,
+      "tost_approx_p_0.5pp": 1.0,
+      "equiv_within_1.0pp": false,
+      "tost_approx_p_1.0pp": 0.9996,
+      "equiv_within_2.0pp": false,
+      "tost_approx_p_2.0pp": 0.9962
+     }
+    },
+    "mcs_G1G2G3": {
+     "survivors": [
+      "G1",
+      "G3"
+     ],
+     "note": "self-implemented block-bootstrap range MCS approximation; not cross-validated against R MCS package; very low power at T=8"
+    }
+   },
+   "h3": {
+    "G1": {
+     "wape": 43.45,
+     "mae": 9921.16
+    },
+    "G2": {
+     "wape": 45.04,
+     "mae": 10284.09
+    },
+    "G3": {
+     "wape": 46.336,
+     "mae": 10579.98
+    },
+    "G4": {
+     "wape": 0.526,
+     "mae": 120.01
+    },
+    "G3-G1": {
+     "dm_stat": -4.4838,
+     "p_raw": 0.0029,
+     "boot_ci95": [
+      2.282,
+      3.628
+     ],
+     "block_len": 3,
+     "tost": {
+      "delta_point_pp": 2.8854,
+      "ci90": [
+       2.32,
+       3.523
+      ],
+      "ci95": [
+       2.282,
+       3.628
+      ],
+      "block_len": 3,
+      "n_boot": 5000,
+      "equiv_within_0.5pp": false,
+      "tost_approx_p_0.5pp": 1.0,
+      "equiv_within_1.0pp": false,
+      "tost_approx_p_1.0pp": 1.0,
+      "equiv_within_2.0pp": false,
+      "tost_approx_p_2.0pp": 1.0
+     }
+    },
+    "G4-G3": {
+     "dm_stat": 2.9151,
+     "p_raw": 0.0225,
+     "boot_ci95": [
+      -60.44,
+      -33.142
+     ],
+     "block_len": 3,
+     "tost": {
+      "delta_point_pp": -45.8102,
+      "ci90": [
+       -59.335,
+       -33.937
+      ],
+      "ci95": [
+       -60.44,
+       -33.142
+      ],
+      "block_len": 3,
+      "n_boot": 5000,
+      "equiv_within_0.5pp": false,
+      "tost_approx_p_0.5pp": 1.0,
+      "equiv_within_1.0pp": false,
+      "tost_approx_p_1.0pp": 1.0,
+      "equiv_within_2.0pp": false,
+      "tost_approx_p_2.0pp": 1.0
+     }
+    },
+    "mcs_G1G2G3": {
+     "survivors": [
+      "G1"
+     ],
+     "note": "self-implemented block-bootstrap range MCS approximation; not cross-validated against R MCS package; very low power at T=8"
+    }
+   }
+  },
+  "ENT-003": {
+   "n_rows": 7200,
+   "n_projects": 60,
+   "months": [
+    1,
+    120
+   ],
+   "groups": [
+    "华东区域项目群",
+    "华南区域项目群",
+    "海外EPC项目群"
+   ],
+   "h1": {
+    "G1": {
+     "wape": 8.665,
+     "mae": 2845.18
+    },
+    "G2": {
+     "wape": 9.133,
+     "mae": 2998.97
+    },
+    "G3": {
+     "wape": 7.925,
+     "mae": 2602.45
+    },
+    "G4": {
+     "wape": 0.36,
+     "mae": 118.18
+    },
+    "G3-G1": {
+     "dm_stat": 0.6507,
+     "p_raw": 0.536,
+     "boot_ci95": [
+      -2.535,
+      1.491
+     ],
+     "block_len": 1,
+     "tost": {
+      "delta_point_pp": -0.7392,
+      "ci90": [
+       -2.085,
+       0.779
+      ],
+      "ci95": [
+       -2.535,
+       1.491
+      ],
+      "block_len": 1,
+      "n_boot": 5000,
+      "equiv_within_0.5pp": false,
+      "tost_approx_p_0.5pp": 0.63,
+      "equiv_within_1.0pp": false,
+      "tost_approx_p_1.0pp": 0.3608,
+      "equiv_within_2.0pp": false,
+      "tost_approx_p_2.0pp": 0.1004
+     }
+    },
+    "G4-G3": {
+     "dm_stat": 5.7455,
+     "p_raw": 0.0007,
+     "boot_ci95": [
+      -10.927,
+      -4.884
+     ],
+     "block_len": 1,
+     "tost": {
+      "delta_point_pp": -7.5656,
+      "ci90": [
+       -10.099,
+       -5.367
+      ],
+      "ci95": [
+       -10.927,
+       -4.884
+      ],
+      "block_len": 1,
+      "n_boot": 5000,
+      "equiv_within_0.5pp": false,
+      "tost_approx_p_0.5pp": 1.0,
+      "equiv_within_1.0pp": false,
+      "tost_approx_p_1.0pp": 1.0,
+      "equiv_within_2.0pp": false,
+      "tost_approx_p_2.0pp": 1.0
+     }
+    },
+    "mcs_G1G2G3": {
+     "survivors": [
+      "G1",
+      "G3"
+     ],
+     "note": "self-implemented block-bootstrap range MCS approximation; not cross-validated against R MCS package; very low power at T=8"
+    }
+   },
+   "h3": {
+    "G1": {
+     "wape": 42.532,
+     "mae": 8869.23
+    },
+    "G2": {
+     "wape": 44.787,
+     "mae": 9339.57
+    },
+    "G3": {
+     "wape": 46.286,
+     "mae": 9652.16
+    },
+    "G4": {
+     "wape": 0.566,
+     "mae": 118.02
+    },
+    "G3-G1": {
+     "dm_stat": -5.547,
+     "p_raw": 0.0009,
+     "boot_ci95": [
+      3.062,
+      4.635
+     ],
+     "block_len": 3,
+     "tost": {
+      "delta_point_pp": 3.7545,
+      "ci90": [
+       3.184,
+       4.482
+      ],
+      "ci95": [
+       3.062,
+       4.635
+      ],
+      "block_len": 3,
+      "n_boot": 5000,
+      "equiv_within_0.5pp": false,
+      "tost_approx_p_0.5pp": 1.0,
+      "equiv_within_1.0pp": false,
+      "tost_approx_p_1.0pp": 1.0,
+      "equiv_within_2.0pp": false,
+      "tost_approx_p_2.0pp": 1.0
+     }
+    },
+    "G4-G3": {
+     "dm_stat": 2.7342,
+     "p_raw": 0.0292,
+     "boot_ci95": [
+      -60.416,
+      -32.978
+     ],
+     "block_len": 3,
+     "tost": {
+      "delta_point_pp": -45.7204,
+      "ci90": [
+       -59.631,
+       -33.636
+      ],
+      "ci95": [
+       -60.416,
+       -32.978
+      ],
+      "block_len": 3,
+      "n_boot": 5000,
+      "equiv_within_0.5pp": false,
+      "tost_approx_p_0.5pp": 1.0,
+      "equiv_within_1.0pp": false,
+      "tost_approx_p_1.0pp": 1.0,
+      "equiv_within_2.0pp": false,
+      "tost_approx_p_2.0pp": 1.0
+     }
+    },
+    "mcs_G1G2G3": {
+     "survivors": [
+      "G1"
+     ],
+     "note": "self-implemented block-bootstrap range MCS approximation; not cross-validated against R MCS package; very low power at T=8"
+    }
+   }
+  },
+  "ENT-004": {
+   "n_rows": 7200,
+   "n_projects": 60,
+   "months": [
+    1,
+    120
+   ],
+   "groups": [
+    "华东区域项目群",
+    "华南区域项目群",
+    "海外EPC项目群"
+   ],
+   "h1": {
+    "G1": {
+     "wape": 5.988,
+     "mae": 1462.04
+    },
+    "G2": {
+     "wape": 6.956,
+     "mae": 1698.51
+    },
+    "G3": {
+     "wape": 7.422,
+     "mae": 1812.23
+    },
+    "G4": {
+     "wape": 0.421,
+     "mae": 102.86
+    },
+    "G3-G1": {
+     "dm_stat": -3.1695,
+     "p_raw": 0.0157,
+     "boot_ci95": [
+      0.529,
+      2.063
+     ],
+     "block_len": 1,
+     "tost": {
+      "delta_point_pp": 1.4341,
+      "ci90": [
+       0.586,
+       2.027
+      ],
+      "ci95": [
+       0.529,
+       2.063
+      ],
+      "block_len": 1,
+      "n_boot": 5000,
+      "equiv_within_0.5pp": false,
+      "tost_approx_p_0.5pp": 0.9834,
+      "equiv_within_1.0pp": false,
+      "tost_approx_p_1.0pp": 0.8198,
+      "equiv_within_2.0pp": false,
+      "tost_approx_p_2.0pp": 0.0774
+     }
+    },
+    "G4-G3": {
+     "dm_stat": 3.0815,
+     "p_raw": 0.0178,
+     "boot_ci95": [
+      -11.993,
+      -2.827
+     ],
+     "block_len": 1,
+     "tost": {
+      "delta_point_pp": -7.0004,
+      "ci90": [
+       -11.003,
+       -3.581
+      ],
+      "ci95": [
+       -11.993,
+       -2.827
+      ],
+      "block_len": 1,
+      "n_boot": 5000,
+      "equiv_within_0.5pp": false,
+      "tost_approx_p_0.5pp": 1.0,
+      "equiv_within_1.0pp": false,
+      "tost_approx_p_1.0pp": 0.9994,
+      "equiv_within_2.0pp": false,
+      "tost_approx_p_2.0pp": 0.9936
+     }
+    },
+    "mcs_G1G2G3": {
+     "survivors": [
+      "G1"
+     ],
+     "note": "self-implemented block-bootstrap range MCS approximation; not cross-validated against R MCS package; very low power at T=8"
+    }
+   },
+   "h3": {
+    "G1": {
+     "wape": 42.692,
+     "mae": 7045.9
+    },
+    "G2": {
+     "wape": 44.63,
+     "mae": 7365.7
+    },
+    "G3": {
+     "wape": 45.489,
+     "mae": 7507.5
+    },
+    "G4": {
+     "wape": 0.67,
+     "mae": 110.54
+    },
+    "G3-G1": {
+     "dm_stat": -6.3365,
+     "p_raw": 0.0004,
+     "boot_ci95": [
+      2.298,
+      3.359
+     ],
+     "block_len": 3,
+     "tost": {
+      "delta_point_pp": 2.7969,
+      "ci90": [
+       2.32,
+       3.283
+      ],
+      "ci95": [
+       2.298,
+       3.359
+      ],
+      "block_len": 3,
+      "n_boot": 5000,
+      "equiv_within_0.5pp": false,
+      "tost_approx_p_0.5pp": 1.0,
+      "equiv_within_1.0pp": false,
+      "tost_approx_p_1.0pp": 1.0,
+      "equiv_within_2.0pp": false,
+      "tost_approx_p_2.0pp": 1.0
+     }
+    },
+    "G4-G3": {
+     "dm_stat": 3.1632,
+     "p_raw": 0.0159,
+     "boot_ci95": [
+      -58.911,
+      -33.187
+     ],
+     "block_len": 3,
+     "tost": {
+      "delta_point_pp": -44.8196,
+      "ci90": [
+       -57.403,
+       -33.684
+      ],
+      "ci95": [
+       -58.911,
+       -33.187
+      ],
+      "block_len": 3,
+      "n_boot": 5000,
+      "equiv_within_0.5pp": false,
+      "tost_approx_p_0.5pp": 1.0,
+      "equiv_within_1.0pp": false,
+      "tost_approx_p_1.0pp": 1.0,
+      "equiv_within_2.0pp": false,
+      "tost_approx_p_2.0pp": 1.0
+     }
+    },
+    "mcs_G1G2G3": {
+     "survivors": [
+      "G1"
+     ],
+     "note": "self-implemented block-bootstrap range MCS approximation; not cross-validated against R MCS package; very low power at T=8"
+    }
+   }
+  }
+ }
+}

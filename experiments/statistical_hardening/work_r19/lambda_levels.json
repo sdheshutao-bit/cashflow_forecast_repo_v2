@@ -1,0 +1,144 @@
+{
+ "Ridge": {
+  "model": "Ridge",
+  "n_train": 72,
+  "n_test": 18,
+  "lambda_grid": [
+   0.1,
+   0.3,
+   0.5,
+   0.7,
+   1.0
+  ],
+  "methods": {
+   "Base": {
+    "ent": 72.655,
+    "grp": 72.756,
+    "proj": 73.684,
+    "maxcoh": 0.0
+   },
+   "BU": {
+    "ent": 70.111,
+    "grp": 70.212,
+    "proj": 73.684,
+    "maxcoh": 0.0
+   },
+   "OLS": {
+    "ent": 72.624,
+    "grp": 72.724,
+    "proj": 75.405,
+    "maxcoh": 0.0
+   },
+   "WLS": {
+    "ent": 70.447,
+    "grp": 70.547,
+    "proj": 74.018,
+    "maxcoh": 0.0
+   },
+   "MinT_lam0.1": {
+    "ent": 70.447,
+    "grp": 70.547,
+    "proj": 74.018,
+    "maxcoh": 0.0
+   },
+   "MinT_lam0.3": {
+    "ent": 70.447,
+    "grp": 70.547,
+    "proj": 74.018,
+    "maxcoh": 0.0
+   },
+   "MinT_lam0.5": {
+    "ent": 70.447,
+    "grp": 70.547,
+    "proj": 74.018,
+    "maxcoh": 0.0
+   },
+   "MinT_lam0.7": {
+    "ent": 70.447,
+    "grp": 70.547,
+    "proj": 74.018,
+    "maxcoh": 0.0
+   },
+   "MinT_lam1.0": {
+    "ent": 70.447,
+    "grp": 70.547,
+    "proj": 74.018,
+    "maxcoh": 0.0
+   }
+  },
+  "check_lam03_mint_ent": 70.447,
+  "check_lam03_match": true,
+  "paper_reference": "Ridge WLS ent=70.447/grp=70.547/proj=74.018; MLP WLS ent=71.926/grp=72.119/proj=76.173, MinT(.3)=71.884"
+ },
+ "MLP": {
+  "model": "MLP",
+  "n_train": 72,
+  "n_test": 18,
+  "lambda_grid": [
+   0.1,
+   0.3,
+   0.5,
+   0.7,
+   1.0
+  ],
+  "methods": {
+   "Base": {
+    "ent": 72.694,
+    "grp": 72.721,
+    "proj": 74.918,
+    "maxcoh": 324.708
+   },
+   "BU": {
+    "ent": 70.63,
+    "grp": 70.821,
+    "proj": 74.918,
+    "maxcoh": 0.0
+   },
+   "OLS": {
+    "ent": 72.628,
+    "grp": 72.824,
+    "proj": 76.291,
+    "maxcoh": 0.0
+   },
+   "WLS": {
+    "ent": 71.926,
+    "grp": 72.119,
+    "proj": 76.173,
+    "maxcoh": 0.0
+   },
+   "MinT_lam0.1": {
+    "ent": 71.824,
+    "grp": 72.019,
+    "proj": 76.057,
+    "maxcoh": 0.0
+   },
+   "MinT_lam0.3": {
+    "ent": 71.884,
+    "grp": 72.078,
+    "proj": 76.119,
+    "maxcoh": 0.0
+   },
+   "MinT_lam0.5": {
+    "ent": 71.906,
+    "grp": 72.099,
+    "proj": 76.146,
+    "maxcoh": 0.0
+   },
+   "MinT_lam0.7": {
+    "ent": 71.917,
+    "grp": 72.11,
+    "proj": 76.161,
+    "maxcoh": 0.0
+   },
+   "MinT_lam1.0": {
+    "ent": 71.926,
+    "grp": 72.119,
+    "proj": 76.173,
+    "maxcoh": 0.0
+   }
+  },
+  "check_lam03_mint_ent": 71.884,
+  "check_lam03_match": true,
+  "paper_reference": "Ridge WLS ent=70.447/grp=70.547/proj=74.018; MLP WLS ent=71.926/grp=72.119/proj=76.173, MinT(.3)=71.884"
+ }
+}
